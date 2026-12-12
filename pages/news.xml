@@ -2,17 +2,21 @@
 <body id="news" xmlns="http://www.w3.org/1999/xhtml">
     <h1 lang="en">News</h1>
 	<h1 lang="fr">Nouvelles</h1>
+	<h1 lang="ja">お知らせ</h1>
     <main>
         
         <article>
             <h3 class="post-title" lang="en">The TEI has awarded its 2025 Community Prize to Endings!</h3>
             <h3 class="post-title" lang="fr">La TEI a décerné son prix Communitaire 2025 au projet « Endings »!</h3>
+            <h3 class="post-title" lang="ja">TEI が 2025 年のコミュニティ賞を Endings に授与</h3>
             <p class="post-meta" lang="en">Posted on Sept 26, 2025</p>
             <p class="post-meta" lang="fr">Publié le 26 septembre 2025</p>
+            <p class="post-meta" lang="ja">2025 年 9 月 26 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en"><a href="tei_prize.html">Find out more</a> about the award.</p>
                     <p lang="fr"><a href="tei_prize.html">En savoir plus</a> sur le prix.</p>
+                    <p lang="ja">受賞について<a href="tei_prize.html">詳しくはこちら</a>。</p>
                 </div>
             </div>
             
@@ -21,13 +25,16 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.4.9 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.4.9 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.4.9 を公開</h3>
             <p class="post-meta" lang="en">Posted on Oct 23, 2024</p>
 			<p class="post-meta" lang="fr">Publié le 12 octobre 2024</p>
+			<p class="post-meta" lang="ja">2024 年 10 月 23 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">Une nouvelle version de l'outil staticSearch, prête à l’emploi, a été publiée :</p>
+					<p lang="ja">staticSearch の、実運用に使える新しいリリースを公開した。</p>
                     <ul>
                         <li><a
                             href="https://github.com/projectEndings/staticSearch/releases/tag/v1.4.9"
@@ -42,6 +49,7 @@
                                 href="staticSearch/docs/newSinceVersion1.html">list of changes</a>. </p>
 								
 					<p lang="fr">Il s'agit d'une version de correction de bogues à la branche stable 1.4 de staticSearch. Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète ici, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>.</p>
+					<p lang="ja">これは staticSearch の安定版 1.4 系の不具合修正版である。このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で、<a href="staticSearch/docs/newSinceVersion1.html">変更点の一覧</a>とあわせて読める。</p>
                 </div>
             </div>
             
@@ -49,14 +57,17 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.4.4 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.4.4 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.4.4 を公開</h3>
             <p class="post-meta" lang="en">Posted on Feb 5, 2023</p>
 			<p class="post-meta" lang="fr">Publié le 5 février 2023</p>
+			<p class="post-meta" lang="ja">2023 年 2 月 5 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">Une nouvelle version de l'outil staticSearch, prête à l’emploi, a été publiée :
 </p>
+					<p lang="ja">staticSearch の、実運用に使える新しいリリースを公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.4.4"
@@ -71,6 +82,7 @@
                             href="staticSearch/docs/newSinceVersion1.html">list of changes</a>.</p>
 					<p lang="fr">Il s'agit d'une version de correction de bogues à la branche stable 1.4 de staticSearch. Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète ici, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>.
 </p>
+					<p lang="ja">これは staticSearch の安定版 1.4 系の不具合修正版である。このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で、<a href="staticSearch/docs/newSinceVersion1.html">変更点の一覧</a>とあわせて読める。</p>
                 </div>
             </div>
             
@@ -78,8 +90,10 @@
         <article>
             <h3 class="post-title" lang="en">Nicholas Thieberger Presentation</h3>
 			<h3 class="post-title" lang="fr">Présentation de Nicholas Thieberger</h3>
+			<h3 class="post-title" lang="ja">Nicholas Thieberger の講演</h3>
             <p class="post-meta" lang="en">Posted on March 22, 2022</p>
 			<p class="post-meta" lang="fr">Publié le 22 mars 2022</p>
+			<p class="post-meta" lang="ja">2022 年 3 月 22 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">Dr. Nicholas Thieberger presented a follow-up to his Endings Symposium paper
@@ -87,14 +101,17 @@
                         March 21, 2022. A <a href="Nick_Thieberger_Lansdowne_2022-03-21.mp4"
                             >video</a> of the presentation is available.</p>
 					<p lang="fr">Nicholas Thieberger a présenté le 21 mars 2022 le suivi de sa présenatation lors du symposium Endings intitulé "How do we know what we know about the world's languages ?" Une <a href="https://endings.uvic.ca/Nick_Thieberger_Lansdowne_2022-03-21.mp4">video</a> de la présentation est disponible.</p>
+					<p lang="ja">Nicholas Thieberger 博士が、2022 年 3 月 21 日、Endings シンポジウムでの発表の続編として、<q>How do we know what we know about the world’s languages?</q>（世界の言語について知っていることを、私たちはどうやって知るのか）と題する講演を行った。講演の<a href="Nick_Thieberger_Lansdowne_2022-03-21.mp4">動画</a>を公開している。</p>
                 </div>
             </div>
         </article>
         <article>
             <h3 class="post-title" lang="en">James Cummings Presentation</h3>
 			<h3 class="post-title" lang="fr">Présentation de James Cummings</h3>
+			<h3 class="post-title" lang="ja">James Cummings の講演</h3>
             <p class="post-meta" lang="en">Posted on Feb 1, 2022</p>
 			<p class="post-meta" lang="fr">Publié le 1 février 2022</p>
+			<p class="post-meta" lang="ja">2022 年 2 月 1 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">Dr. James Cummings presented a follow-up to his Endings Symposium paper,
@@ -104,20 +121,24 @@
                         presentation is available.</p>
 						
 					<p lang="fr">James Cummings a présenté le 31 janvier 2022 un suivi de sa présentation lors du symposium Endings, intitulé “‘Here to enter a dyvel wyth thunder and fyre’ – A  Plea for Editorial Infrastructure in the Digital Age.” Une <a href="https://endings.uvic.ca/James_Cummings_Landsdowne_2022.mp4">video</a> de la présentation est disponible.</p>
+					<p lang="ja">James Cummings 博士が、2022 年 1 月 31 日、Endings シンポジウムでの発表の続編として、<q>“Here to enter a dyvel wyth thunder and fyre” – A Plea for Editorial Infrastructure in the Digital Age</q>（デジタル時代の編集基盤を求めて）と題する講演を行った。講演の<a href="James_Cummings_Landsdowne_2022.mp4">動画</a>を公開している。</p>
                 </div>
             </div>
         </article>
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.4.1 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.4.1 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.4.1 を公開</h3>
             <p class="post-meta" lang="en">Posted on Feb 15, 2022</p>
 			<p class="post-meta" lang="fr">Publié le 15 février 2022</p>
+			<p class="post-meta" lang="ja">2022 年 2 月 15 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">Une nouvelle version de l'outil staticSearch, prête à l’emploi, a été publiée :
 </p>
+					<p lang="ja">staticSearch の、実運用に使える新しいリリースを公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.4.1"
@@ -131,6 +152,7 @@
                             href="staticSearch/docs/newSinceVersion1.html">list of changes</a>. </p>
 					<p lang="fr">Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète <a href="https://endings.uvic.ca/staticSearch/docs/index.html">ici</a>, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>. 
 </p>
+					<p lang="ja">このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で、<a href="staticSearch/docs/newSinceVersion1.html">変更点の一覧</a>とあわせて読める。</p>
                 </div>
             </div>
             
@@ -138,14 +160,17 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.3 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.3 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.3 を公開</h3>
             <p class="post-meta" lang="en">Posted on May 2, 2021</p>
 			<p class="post-meta" lang="fr">Publié le 2 mai 2021</p>
+			<p class="post-meta" lang="ja">2021 年 5 月 2 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">Une nouvelle version de l'outil staticSearch, prête à l’emploi, a été publiée :
 </p>
+					<p lang="ja">staticSearch の、実運用に使える新しいリリースを公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.3.0"
@@ -160,6 +185,7 @@
 							
 					<p lang="fr">Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète <a href="https://endings.uvic.ca/staticSearch/docs/index.html">ici</a>, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>.
 </p>
+					<p lang="ja">このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で、<a href="staticSearch/docs/newSinceVersion1.html">変更点の一覧</a>とあわせて読める。</p>
                 </div>
             </div>
             
@@ -167,12 +193,15 @@
         <article>
             <h3 class="post-title" lang="en">Francotoile goes live!</h3>
 			<h3 class="post-title" lang="fr">Le site Francotoile mis à jour</h3>
+			<h3 class="post-title" lang="ja">Francotoile を公開</h3>
             <p class="post-meta" lang="en">Posted on April 7, 2021</p>
 			<p class="post-meta" lang="fr">Publié le 7 avril 2021</p>
+			<p class="post-meta" lang="ja">2021 年 4 月 7 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new entirely static Endings-compliant site has been published:</p>
 					<p lang="fr">Un nouveau site entièrement statique et conforme à Endings a été publié :</p>
+					<p lang="ja">Endings に準拠した、完全に静的な新しいサイトを公開した。</p>
                     <ul lang="en">
                         <li><a href="https://francotoile.uvic.ca">Francotoile</a>, edition 2.0b.
                         </li>
@@ -180,11 +209,13 @@
 					<ul lang="fr">
 						<li><a href="https://francotoile.uvic.ca">Francotoile</a>, édition 2.0b.</li>
 					</ul>
+					<ul lang="ja"><li><a href="https://francotoile.uvic.ca">Francotoile</a>、第 2.0b 版</li></ul>
                     <p lang="en">Dr. Catherine Caws's Francotoile project was first published over a dozen
                         years ago, as a Tomcat/eXist application; it has now been entirely rewritten
                         as a static site, using the staticSearch engine. </p>
 						
 					<p lang="fr">Le projet Francotoile de la Professeure Catherine Caws a été publié pour la première fois il y a plus d'une douzaine d'années, sous la forme d'une application Tomcat/eXist ; il a maintenant été entièrement réécrit sous la forme d'un site statique, utilisant le moteur de recherche staticSearch.</p>
+					<p lang="ja">Catherine Caws 博士の Francotoile プロジェクトは、十数年前に Tomcat/eXist のアプリケーションとして最初に公開された。今回、検索エンジン staticSearch を使い、静的なサイトとして全面的に書き直された。</p>
                 </div>
             </div>
             
@@ -192,13 +223,16 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.2 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.2 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.2 を公開</h3>
             <p class="post-meta" lang="en">Posted on March 3, 2021</p>
 			<p class="post-meta" lang="fr">Publié le 3 mars 2021</p>
+			<p class="post-meta" lang="ja">2021 年 3 月 3 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">The second production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">La deuxième version prête à l’emploi de l'outil staticSearch a été publiée :</p>
+					<p lang="ja">staticSearch の、実運用に使える 2 番目の版を公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.2.0"
@@ -211,6 +245,7 @@
                             href="staticSearch/docs/index.html">here</a>. </p>
 					<p lang="fr">Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète <a href="https://endings.uvic.ca/staticSearch/docs/index.html">ici</a>, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>.
 </p>
+					<p lang="ja">このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で読める。</p>
                 </div>
             </div>
             
@@ -218,13 +253,16 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.1 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.1 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.1 を公開</h3>
             <p class="post-meta" lang="en">Posted on January 9, 2021</p>
 			<p class="post-meta" lang="fr">Publié le 9 janvier 2021</p>
+			<p class="post-meta" lang="ja">2021 年 1 月 9 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">The second production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">La deuxième version prête à l’emploi de l'outil staticSearch a été publiée :</p>
+					<p lang="ja">staticSearch の、実運用に使える 2 番目の版を公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.1.0"
@@ -238,6 +276,7 @@
 							
 					<p lang="fr">Cet outil est déjà utilisé dans <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Cette version contient plusieurs nouvelles fonctionnalités et améliorations. Vous pouvez consulter la documentation complète <a href="https://endings.uvic.ca/staticSearch/docs/index.html">ici</a>, ainsi que la <a href="https://endings.uvic.ca/staticSearch/docs/newSinceVersion1.html">liste des changements</a>.
 </p>
+					<p lang="ja">このツールは既に<a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">Endings に準拠した多くのサイト</a>で使われている。この版には新しい機能と改良がいくつか含まれる。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で読める。</p>
                 </div>
 				
             </div>
@@ -246,13 +285,16 @@
         <article>
             <h3 class="post-title" lang="en">staticSearch 1.0 released!</h3>
 			<h3 class="post-title" lang="fr">Sortie de staticSearch 1.0 !</h3>
+			<h3 class="post-title" lang="ja">staticSearch 1.0 を公開</h3>
             <p class="post-meta" lang="en">Posted on October 14, 2020</p>
 			<p class="post-meta" lang="fr">Publié le 14 octobre 2020</p>
+			<p class="post-meta" lang="ja">2020 年 10 月 14 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">The first production-ready release of the staticSearch tool has been
                         released:</p>
 					<p lang="fr">La première version prête à l’emploi de l'outil staticSearch a été publiée :</p>
+					<p lang="ja">staticSearch の、実運用に使える最初の版を公開した。</p>
                     <ul>
                         <li><a
                                 href="https://github.com/projectEndings/staticSearch/releases/tag/v1.0.0"
@@ -264,6 +306,7 @@
 					<p lang="fr">Cet outil est déjà utilisé dans un certain nombre de <a href="https://endings.uvic.ca/staticSearch/docs/projectsUsingSS.html">de nombreux sites conformes à Endings</a>. Vous pouvez consulter la documentation complète <a href=
 					"https://endings.uvic.ca/staticSearch/docs/index.html">ici</a>.
 </p>
+					<p lang="ja">このツールは既に Endings に準拠したいくつかのサイトで使われている。ドキュメントの全体は<a href="staticSearch/docs/index.html">こちら</a>で読める。</p>
                 </div>
             </div>
             
@@ -271,12 +314,15 @@
         <article>
             <h3 class="post-title" lang="en">MyNDIR goes live!</h3>
 			<h3 class="post-title" lang="fr">MyNDIR est en ligne !</h3>
+			<h3 class="post-title" lang="ja">MyNDIR を公開</h3>
             <p class="post-meta" lang="en">Posted on August 18, 2020</p>
 			<p class="post-meta" lang="fr">Publié le 18 août 2020</p>
+			<p class="post-meta" lang="ja">2020 年 8 月 18 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">A new entirely static Endings-compliant site has been published:</p>
 					<p lang="fr">Un nouveau site entièrement statique et conforme à Endings a été publié :</p>
+					<p lang="ja">Endings に準拠した、完全に静的な新しいサイトを公開した。</p>
                     <ul lang="en">
                         <li><a href="https://myndir.uvic.ca">My Norse Digital Image Repository</a>,
                             edition 2.0. </li>
@@ -284,6 +330,7 @@
 					<ul lang="fr">
 						<li><a href="https://myndir.uvic.ca">My Norse Digital Image Repository</a>, édition 2.0.</li>
 					</ul>
+					<ul lang="ja"><li><a href="https://myndir.uvic.ca">My Norse Digital Image Repository</a>、第 2.0 版</li></ul>
                     <p lang="en">MyNDIR is a long-term project by Trish Baer that was originally a
                         Cocoon/eXist application. Trish attended our 2019 DHSI course on Endings,
                             <q>Endings: How to End (and Archive) your Digital Project,</q> and has
@@ -291,6 +338,7 @@
                         fabulous results! </p>
 					<p lang="fr">MyNDIR est un projet à long terme de Trish Baer qui était à l'origine une application Cocoon/eXist. Trish a participé à notre cours <a href="https://dhsi.org/">DHSI</a> 2019, "Endings: How to End (and Archive) your Digital Project,", et a depuis travaillé avec HCMC pour restructurer et redessiner le site. Jetez un coup d'œil aux fabuleux résultats !
 </p>
+					<p lang="ja">MyNDIR は Trish Baer による長期のプロジェクトで、もとは Cocoon/eXist のアプリケーションであった。Trish は 2019 年の DHSI での Endings の講座 <q>Endings: How to End (and Archive) your Digital Project</q> に参加し、その後 HCMC とともにサイトの構成と設計をやり直してきた。すばらしい成果をぜひご覧いただきたい。</p>
                 </div>
             </div>
             
@@ -298,12 +346,15 @@
         <article>
             <h3 class="post-title" lang="en">Progress in Lockdown</h3>
 			<h3 class="post-title" lang="fr">Les progrès pendant le confinement</h3>
+			<h3 class="post-title" lang="ja">ロックダウン中の進展</h3>
             <p class="post-meta" lang="en">Posted on August 5, 2020</p>
 			<p class="post-meta" lang="fr">Publié le 5 août 2020</p>
+			<p class="post-meta" lang="ja">2020 年 8 月 5 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry">
                     <p lang="en">We have just published three entirely static sites:</p>
 					<p lang="fr">Nous venons de publier trois sites entièrement statiques :</p>
+					<p lang="ja">完全に静的なサイトを 3 つ公開した。</p>
                     <ul lang="en">
                         <li><a href="https://mapoflondon.uvic.ca">The Map of Early Modern
                             London</a>, edition 6.4. </li>
@@ -320,8 +371,14 @@
 						<li><a href="https://johnkeats.uvic.ca">Mapping Keats's Progress</a>,
 							édition 3.0. </li>
 					</ul>
+					<ul lang="ja">
+					    <li><a href="https://mapoflondon.uvic.ca">The Map of Early Modern London</a>、第 6.4 版</li>
+					    <li><a href="https://bcgenesis.uvic.ca">The Colonial Despatches</a>、第 2.1 版</li>
+					    <li><a href="https://johnkeats.uvic.ca">Mapping Keats's Progress</a>、第 3.0 版</li>
+					</ul>
                     <p lang="en">and we're about to publish a fourth, Trish Baer's MyNDIR.</p>
 					<p lang="fr">et nous sommes sur le point d'en publier un quatrième, MyNDIR de Trish Baer.</p>
+					<p lang="ja">さらに 4 つ目として、Trish Baer の MyNDIR を近く公開する。</p>
                     <p lang="en">All four of these are using recent versions of the Endings <a
                             href="https://github.com/projectEndings/staticSearch">staticSearch
                             tool</a>, which now includes support for wildcard searches as well as
@@ -329,6 +386,7 @@
                             href="https://bcgenesis.uvic.ca/search.html">Despatches site</a>. </p>
 							
 					<p lang="fr">Ces quatre projets utilisent des versions récentes de l'outil Endings <a href="https://github.com/projectEndings/staticSearch">staticSearch</a>, qui prend désormais en charge les recherches par caractères génériques ainsi que les booléens et une variété de filtres de recherche différents. Découvrez-le sur le site <a href="https://bcgenesis.uvic.ca/search.html">Despatches</a>.</p>
+					<p lang="ja">4 つとも、Endings の <a href="https://github.com/projectEndings/staticSearch">staticSearch</a> の最近の版を使っている。staticSearch は、ブール検索やさまざまな絞り込みに加え、ワイルドカード検索にも対応した。<a href="https://bcgenesis.uvic.ca/search.html">Despatches のサイト</a>で試していただきたい。</p>
 							
                     <p lang="en">This is a significant point in our work. Not only have we developed a set of
                         rigorous principles for digital longevity; we have also applied them with
@@ -343,6 +401,7 @@
 					<p lang="fr">Il s'agit d'une étape importante de notre travail. Non seulement avons-nous développé un ensemble de principes rigoureux pour la longévité numérique, nous les avons également appliqués avec succès à un grand nombre de projets. Nous avons résolu le problème de la dépendance à l'égard de la recherche bien plus efficacement que nous ne l'espérions ; lorsque nous avons commencé Endings, nous n'avions aucune idée de la manière de l'aborder, et maintenant nous avons des pages de recherche qui sont meilleures, plus rapides, plus configurables et plus élégantes que ce que les anciennes bases de données nous permettaient d'obtenir. Nous avons été en mesure de supprimer deux applications de base de données XML et, lorsque MyNDIR sera publié, nous serons en mesure d'en supprimer une troisième et d'arrêter une instance Tomcat entière.
 
 					</p>	
+					<p lang="ja">これは私たちの仕事にとって大きな節目である。デジタル資源の長期的な持続のための厳格な原則を作り上げただけでなく、それを相当数のプロジェクトに適用し、完全に成功した。検索がサーバーに依存するという問題は、予想していたよりはるかにうまく解決できた。Endings を始めたときには、どう取り組めばよいか見当もつかなかったが、今では、従来のデータベースで実現できていたものよりも優れ、速く、設定の自由が利き、洗練された検索ページがある。XML データベースのアプリケーションは既に 2 つ停止した。MyNDIR を公開すれば 3 つ目も外して、Tomcat のインスタンスを 1 つまるごと止められる。</p>	
 						
                     <p lang="en">We're also able to demonstrate that multiple editions can live side-by-side,
                         just like books on a shelf; <a href="https://mapoflondon.uvic.ca/old/6.3/"
@@ -355,6 +414,7 @@
 						
 					<p lang="fr">Nous sommes également en mesure de démontrer que plusieurs éditions peuvent coexister, comme des livres sur une étagère ; <a href="https://mapoflondon.uvic.ca/old/6.3/">MoEML</a> 6.3 est toujours disponible, tout comme <a href="https://bcgenesis.uvic.ca/old/2.0/">Despatches 2.0</a>. Il n'y a aucune raison de ne pas les conserver, ainsi que toutes les éditions ultérieures, pour toujours si nous le voulons et si nous pouvons nous permettre d'utiliser l'espace disque. À tout moment, la bibliothèque peut prendre l'une ou l'autre de ces éditions, ou toutes, et les diffuser elle-même sans avoir besoin d'un serveur autre qu'un vieux serveur web.
 </p>
+					<p lang="ja">また、本棚の書物のように、複数の版が並んで存在できることも示せる。<a href="https://mapoflondon.uvic.ca/old/6.3/">MoEML</a> 6.3 も、<a href="https://bcgenesis.uvic.ca/old/2.0/">Despatches 2.0</a> も、まだ閲覧できる。望むなら、そしてディスク容量をまかなえるなら、これらと、その後のすべての版を永久に残しておかない理由はない。図書館は、いつでもこれらの版のどれでも、またはすべてを引き取り、ありふれたウェブサーバーさえあれば、ほかのサーバー環境を一切必要とせずに自ら提供できる。</p>
                 </div>
             </div>
             
@@ -369,8 +429,10 @@
 				<h3 class="post-title">Déclaration de principes des trois organismes sur la gestion des données numériques
 </h3>
 			</a>
+			<a href="2018-12-19-tri-agency-statement/index.html" lang="ja"><h3 class="post-title">デジタル・データの管理に関する 3 助成機関の原則声明</h3></a>
             <p class="post-meta" lang="en">Posted on December 19, 2018</p>
 			<p class="post-meta" lang="fr">Publié le 19 décembre 2018</p>
+			<p class="post-meta" lang="ja">2018 年 12 月 19 日 掲載</p>
             <div class="post-entry-container">
                 <div class="post-entry" lang="en"> The Government of Canada has released its official
                     statement on data management and long-term accessibility for publicly funded
@@ -380,6 +442,7 @@
                 </div>
 				<div class="post-entry" lang="fr">Le gouvernement du Canada a publié sa déclaration officielle sur la gestion des données et l'accessibilité à long terme pour la recherche financée par des fonds publics et sollicite des commentaires sur son projet de politique. <a href="https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management/tri-agency-statement-principles-digital-data-management">Lire la suite</a>
 				</div>
+				<div class="post-entry" lang="ja">カナダ政府は、公的資金による研究のデータ管理と長期的な利用可能性に関する公式の声明を発表し、方針の草案への意見を募っている。<a href="2018-12-19-tri-agency-statement/index.html" class="post-read-more">[続きを読む]</a></div>
             </div>
             
         </article>

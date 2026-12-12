@@ -2,11 +2,14 @@
 <body id="index" xmlns="http://www.w3.org/1999/xhtml">
     <h1 lang="en">The Endings Project</h1>
     <h1 lang="fr">Le projet Endings</h1>
+    <h1 lang="ja">Endings プロジェクト</h1>
     <h2 lang="en">Building Sustainable Digital Humanities Projects</h2>
     <h2 lang="fr">Construire des projets durables en humanités numériques</h2>
+    <h2 lang="ja">持続可能なデジタル・ヒューマニティーズのプロジェクトを作る</h2>
     <main>
         <p lang="en"><strong>How do and how should DH projects conclude?</strong></p>
         <p lang="fr"><strong>Comment les projets de recherche numérique se terminent-ils et comment devraient-ils se terminer ?</strong></p>
+        <p lang="ja"><strong>DH のプロジェクトは、どのように終わるのか。どのように終わるべきなのか。</strong></p>
         <p lang="en">The Endings Project is a project funded by an Insight Grant from the Social Sciences and
             Humanities Research Council of Canada (<a href="http://www.sshrc-crsh.gc.ca/">SSHRC</a>)
             that has created tools, principles, policies and recommendations for digital scholarship
@@ -18,6 +21,7 @@
             principes, des politiques et des recommandations à l'intention des praticiens de la
             recherche numérique afin de créer des ressources accessibles, stables et durables dans
             le domaine des sciences humaines.</p>
+        <p lang="ja">Endings プロジェクトは、カナダ社会科学・人文学研究会議（<a href="http://www.sshrc-crsh.gc.ca/">SSHRC</a>）の Insight Grant による助成を受けている。デジタル研究に携わる人々が、人文学において、誰もが利用でき、安定し、長く存続する資源を作れるよう、ツール・原則・方針・提言を作成してきた。</p>
         <p lang="en">Some of the questions we are attempting to answer include <q>how should we
             preserve projects to retain their dynamic features</q> &amp; <q>where should projects be
             archived?</q> To learn more about us, visit our <a href="about.html">About Page</a>.</p>
@@ -25,5 +29,6 @@
         <p lang="fr">Parmi les questions auxquelles nous tentons de répondre, citons <!--« --><q>comment
             préserver les projets pour conserver leurs caractéristiques dynamiques</q><!-- »--> et <!--« --><q>où
             archiver les projets</q><!-- »-->. Pour en savoir plus sur nous, visitez notre page <a href="about.html">À propos</a>.</p>
+        <p lang="ja">取り組んでいる問いには、<q>動的な機能を保ったまま、プロジェクトをどう保存すべきか</q>、<q>プロジェクトはどこにアーカイブすべきか</q>といったものがある。詳しくは<a href="about.html">概要のページ</a>をご覧いただきたい。</p>
     </main>
 </body>

@@ -31,7 +31,14 @@ function getViewFromStorage() {
         if (ctrl !== null) {
             ctrl.checked = 'checked';
         }
-        changeView(view);
+        //If this page has no content in the stored language, fall back to English.
+        if (!changeView(view)) {
+            let enCtrl = document.querySelector('input[value="en"]');
+            if (enCtrl !== null) {
+                enCtrl.checked = 'checked';
+            }
+            changeView('en');
+        }
     }
     else{
         changeView('en');
@@ -43,20 +50,23 @@ function getViewFromStorage() {
   * @description This is passed a view value. If that value is one 
   *              of basic|intermediate|full, then  it uses the value to 
   *              configure a class in the document.body classList.
-  * @param {String} view A string that should be equal to 'en' or 'fr'. 
+  * @param {String} view A string that should be equal to 'en', 'fr' or 'ja'. 
+  * @return {Boolean} true if the page can be shown in that language.
   */
 function changeView(view) {
     console.log(view);
     //Is it a suitable value?
-    if ((view.match(/^((en)|(fr))$/)) && (document.querySelectorAll('main *[lang="' + view + '"]').length > 0)) {
+    if ((view.match(/^((en)|(fr)|(ja))$/)) && (document.querySelectorAll('main *[lang="' + view + '"]').length > 0)) {
     console.log(document.querySelectorAll('main *[lang="' + view + '"]').length);
         //Is the page already set to this?
         if (!(document.body.classList.contains(view))) {
-            document.body.classList.remove('en', 'fr');
+            document.body.classList.remove('en', 'fr', 'ja');
             document.body.classList.add(view);
             localStorage.setItem('endingsView', view);
         }
+        return true;
     }
+    return false;
 }
 
 window.addEventListener('load', setup);

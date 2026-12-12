@@ -2,6 +2,7 @@
     
     <h1 lang="en">Accomplishments &amp; Outcomes</h1>
     <h1 lang="fr">Réalisations et Résultats</h1>
+    <h1 lang="ja">実績と成果</h1>
     
     <main>
         
@@ -10,27 +11,34 @@
             a great deal of practical and theoretical work, listed here:
         </p>
         <p lang="fr">Le financement du projet Endings par le <a href="https://www.sshrc-crsh.gc.ca/home-accueil-fra.aspx">Conseil de recherches en sciences humaines du Canada (CRSH)</a> nous a permis de réaliser un grand nombre de travaux pratiques et théoriques, dont voici la liste :</p>
+        <p lang="ja">Endings プロジェクトは<a href="https://www.sshrc-crsh.gc.ca/home-accueil-eng.aspx">カナダ社会科学・人文学研究会議（SSHRC）</a>の助成を受け、実践と理論の両面で多くの仕事を成し遂げることができた。その一覧を次に示す。</p>
         
         
         <ul> 
             
             <li lang="en"><a href="principles.html">Project Principles</a></li>
             <li lang="fr"><a href="principles.html">Principes du projet</a></li> 
+            <li lang="ja"><a href="principles.html">プロジェクトの原則</a></li> 
             
             <li lang="en"><a href="compliance.html">Endings Compliance</a></li>
             <li lang="fr"><a href="compliance.html">Conformité aux principes du projet Endings</a></li> 
+            <li lang="ja"><a href="compliance.html">Endings への準拠</a></li> 
             
             <li lang="en"><a href="outputs.html">Our Publications, Presentations and Workshops</a></li>
             <li lang="fr"><a href="outputs.html">Nos publications, présentations et ateliers</a></li> 
+            <li lang="ja"><a href="outputs.html">出版物・発表・ワークショップ</a></li> 
             
             <li lang="en"><a href="survey.html">Survey Results</a></li>
             <li lang="fr"><a href="survey.html">Résultats de notre enquête</a></li> 
+            <li lang="ja"><a href="survey.html">アンケートの結果</a></li> 
             
             <li lang="en"><a href="software.html">Software</a></li>
                 <li lang="fr"><a href="software.html">Logiciels</a></li> 
+                <li lang="ja"><a href="software.html">ソフトウェア</a></li> 
             
             <li lang="en"><a href="https://github.com/projectEndings/">Our Code (on GitHub)</a></li>
                 <li lang="fr"><a href="https://github.com/projectEndings/">Notre code (sur GitHub)</a></li>
+                <li lang="ja"><a href="https://github.com/projectEndings/">ソースコード（GitHub）</a></li>
         </ul> 
         
         
@@ -38,6 +46,7 @@
             
             publications mentioning Endings:</p>
         <p lang="fr">Notre travail a fait l'objet de nombreux commentaires favorables ; voici quelques articles et publications mentionnant Endings :</p>
+        <p lang="ja">私たちの仕事には多くの好意的な反響が寄せられている。Endings に言及した投稿や出版物を次に挙げる。</p>
         
         
         <ul class="bibliography">
