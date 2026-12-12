@@ -125,11 +125,13 @@ article, aside, figcaption, figure, footer, header, hgroup, main, menu, nav, sec
 }
 
 /* Language-switching stuff. */
-body.en *[lang="fr"], body.fr *[lang="en"]{
+body.en *[lang="fr"], body.en *[lang="ja"],
+body.fr *[lang="en"], body.fr *[lang="ja"],
+body.ja *[lang="en"], body.ja *[lang="fr"]{
     display: none;
 }
 
-body:not(.fr) *[lang="fr"]{
+body:not(.fr) *[lang="fr"], body:not(.ja) *[lang="ja"]{
     display: none;
 }
 
@@ -282,6 +284,10 @@ footer p.flex{
     display: flex;
     flex-direction: row;
     align-items: center;
+}
+
+q:lang(ja){
+    quotes: "「" "」" "『" "』";
 }
 
 q:lang(fr){

@@ -3,9 +3,11 @@
     <h1 lang="en">Endings Compliance</h1>
 	<h1 lang="fr">CONFORMITÉ AUX PRINCIPES 
 		DU PROJET « ENDINGS »</h1> 
+	<h1 lang="ja">Endings への準拠</h1> 
     <h2 lang="en">Deliberately coherent, consistent, complete, versioned, valid, dated, portable, static, no
         server scripting, no databases</h2>
 	<h2 lang="fr">Délibérément cohérent, homogène, complet, versionné, valide, daté, portable, statique, sans script de serveur, sans base de données.</h2> 
+	<h2 lang="ja">意図的に、首尾一貫し、整合が取れ、完全で、バージョンが明示され、検証済みで、日付が示され、移植でき、静的で、サーバー側のスクリプトもデータベースも使わない</h2> 
     <main>
         <p style="text-align: center;">
             <img src="img/endings_logo_badge_transparent.svg"
@@ -18,6 +20,7 @@
         <p lang="en">To claim your project's products are Endings-compliant is to promise that they adhere to
             the <a href="principles.html">Endings principles</a>. This means that:</p>
 		<p lang="fr">Affirmer que les produits de votre projet sont conformes aux <a href="principles.html">principes Endings</a> signifie que :</p>
+		<p lang="ja">プロジェクトの成果物が Endings に準拠していると表明することは、それらが <a href="principles.html">Endings 原則</a>に従っていると約束することである。つまり、次のことを意味する。</p>
 		
         <ul lang="en">
             <li>All code (XML, CSS, HTML, etc.) has been thoroughly validated.</li>
@@ -40,12 +43,22 @@
 			<li>Chaque page du site comporte les mêmes informations claires sur l'édition et la date, de sorte qu'elle peut être citée de façon efficace.</li>
 			<li>Il n'y a pas de dépendances externes ; ou s'il y en a, elles sont périphériques à la fonctionnalité principale, et en cas de défaillance, les résultats ne seront pas significatifs.</li>
 		</ul>
+		<ul lang="ja">
+		    <li>すべてのコード（XML、CSS、HTML など）が、十分に検証されている。</li>
+		    <li>すべての内部リンクを試し、リンク先が存在することを確かめてある。</li>
+		    <li>すべての内部リンクが相対リンクであり、サイトをどこにでも置ける。</li>
+		    <li>サーバー側のスクリプト（PHP、JSP、Python など）を必要としない。</li>
+		    <li>バックエンドのデータベース・ソフトウェアを必要としない。</li>
+		    <li>サイトのすべてのページに、同じ明確な版と日付の情報が示されており、的確に引用できる。</li>
+		    <li>外部への依存が無い。あったとしても主な機能にとっては周辺的なもので、それが動かなくなっても影響は小さい。</li>
+		</ul>
 		
 	
         <p lang="en">You can <a href="logos.zip">download a package of our logos</a> in various formats, and
             add one to your site, linking to this page.</p>
 			
 		<p lang="fr">Vous pouvez <a href="logos.zip">télécharger un ensemble de nos logos</a> dans différents formats et en ajouter un sur votre site, avec un lien vers cette page.</p>
+		<p lang="ja">各種の形式を収めた<a href="logos.zip">ロゴの一式をダウンロード</a>し、その 1 つを、このページへのリンクを付けてサイトに掲げることができる。</p>
 			
         <p lang="en">We have developed the <a href="principles.html">Endings principles</a> based on the
             results of a research project on the sustainability of digital humanities
@@ -63,5 +76,6 @@
 		<p lang="fr">Nous avons élaboré les <a href="principles.html">principes Endings</a> sur la base des résultats d'un projet de recherche initié en 2016 sur la pérennité des projets en humanités numériques. Afin de donner au site web de votre projet les meilleures chances de survie et de permettre à une bibliothèque, à un service d'archives, à une organisation communautaire ou à une autre institution de mémoire d'assumer la propriété du site en vue d'une conservation et/ou d'un accès à long terme, vous devez avoir à l'esprit l'« état final » de votre site web lorsque vous commencez votre projet (bien qu'il ne soit jamais trop tard pour entamer ce processus). Pour les besoins de votre recherche, de votre collaboration ou de votre travail, un site web dynamique peut s'avérer tout à fait judicieux pendant la durée de votre projet. Cependant, vous devez prévoir des ressources adéquates (temps et financement) pour « statiser » votre site et lui trouver un emplacement définitif à long terme (dans une bibliothèque, un centre d'archives, etc.).
 
 		</p>
+		<p lang="ja"><a href="principles.html">Endings 原則</a>は、デジタル・ヒューマニティーズのプロジェクトの持続可能性に関する研究の成果をもとに作成した。プロジェクトのウェブサイトが存続する見込みをできるだけ高め、図書館・アーカイブ・地域の団体などの記憶機関が、長期の保存や提供のためにサイトを引き取りやすくするには、プロジェクトを始める時点で、ウェブサイトの<q>最終的な状態</q>を念頭に置いておくべきである（この作業を始めるのに遅すぎるということはないが）。研究・共同作業・業務のためには、プロジェクトの期間中は動的なウェブサイトが理にかなっている場合もあろう。しかし、サイトを<q>静的化</q>し、長期的な最終の置き場所（図書館、アーカイブなど）を見つけるための十分な資源（時間と資金）を確保する計画を立てておくべきである。</p>
     </main>
 </body>

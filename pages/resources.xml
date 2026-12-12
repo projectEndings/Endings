@@ -2,6 +2,7 @@
 <body id="resources" xmlns="http://www.w3.org/1999/xhtml">
     <h1 lang="en">Resources</h1>
 	<h1 lang="fr">Ressources</h1>
+	<h1 lang="ja">資料</h1>
     <main>
         
         <ul lang="en">
@@ -15,22 +16,31 @@
             <li><a href="#projets-utiles">Projets utiles</a></li>
             <li><a href="#pub-autres">Présentations et autres publications</a></li>
         </ul>
+        <ul lang="ja">
+            <li><a href="#our-logos-ja">ロゴ</a></li>
+            <li><a href="#useful-projects-ja">参考になるプロジェクト</a></li>
+            <li><a href="#papers-other-ja">論文とその他の出版物</a></li>
+        </ul>
 
              
         <h3 id="our-logos" lang="en">Our logos</h3>
         <h3 id="nos-logos" lang="fr">Nos logos</h3>
+        <h3 id="our-logos-ja" lang="ja">ロゴ</h3>
 
             <p lang="en">If your projectʼs products are <a href="principles.html">Endings-compliant</a>, you can <a href="https://endings.uvic.ca/logos.zip">download a package of our logos</a> in various formats, and add one to your site.</p>   
             <p lang="fr">Si les produits de votre projet sont conformes aux <a href="principles.html">principes Endings</a>, vous pouvez <a href="https://endings.uvic.ca/logos.zip">télécharger un ensemble de nos logos</a> dans différents formats et en ajouter un sur votre site.</p>
+            <p lang="ja">プロジェクトの成果物が <a href="principles.html">Endings に準拠</a>していれば、各種の形式を収めた<a href="https://endings.uvic.ca/logos.zip">ロゴの一式をダウンロード</a>し、その 1 つをサイトに掲げることができる。</p>
 			
         <h3 id="useful-projects" lang="en">Useful Projects</h3>
 		<h3 id="projets-utiles" lang="fr">Projets utiles</h3>
+		<h3 id="useful-projects-ja" lang="ja">参考になるプロジェクト</h3>
        
 	     <p lang="en">As a supplement to the Endings projectʼs <a href="outputs.html">accomplishments and
             outcomes</a>, we list here a collection of resources that we have found useful,
             especially in the early phases of our research.</p>
         
         <p lang="fr">En complément des réalisations et des résultats du projet Endings, nous présentons ici une liste de ressources que nous avons trouvées utiles, en particulier dans les premières phases de notre recherche.</p>
+        <p lang="ja">Endings プロジェクトの<a href="outputs.html">実績と成果</a>を補うものとして、私たちが特に研究の初期の段階で役立つと感じた資料をここに挙げる。</p>
                 
         
 	    <ul class="bibliography">
@@ -51,14 +61,17 @@
         
         <h3 id="papers-other" lang="en">Papers &amp; Other Publications</h3>
 		<h3 id="pub-autres" lang="fr">Présentations et autres publications</h3>
+		<h3 id="papers-other-ja" lang="ja">論文とその他の出版物</h3>
         <p lang="en">This list demonstrates that preservation has been a concern of the DH community since the
             late 1990s. We present the list in two parts in order to demonstrate our awareness of
             the increasing attention to the challenges addressed in our project.</p>
 			
 		<p lang="fr">Cette liste montre que la préservation est une préoccupation de la communauté des DH depuis la fin des années 1990. Nous présentons la liste en deux parties afin de montrer que nous sommes conscients de l'attention croissante portée aux défis abordés par notre projet.</p>
+		<p lang="ja">この一覧からは、保存の問題が 1990 年代の終わり以来 DH コミュニティの関心事であったことが分かる。本プロジェクトが取り組んだ課題への関心の高まりを私たちも認識していることを示すため、一覧を 2 部に分けて掲げる。</p>
         
         <h4 id="part-i-early-warnings-up-to-2005" lang="en">Part I: Early warnings, up to 2005</h4>
 		<h4 id="part-1" lang="fr">1<sup>ere</sup> Partie : Avertissements précoces, jusqu'en 2005</h4>
+		<h4 id="part-i-early-warnings-up-to-2005-ja" lang="ja">第 1 部：初期の警鐘（2005 年まで）</h4>
 
         <ul class="bibliography">
         <li>Alemneh D. et al. “A Metadata Approach to Preservation of Digital Resources: The
@@ -147,6 +160,7 @@
         
         <h4 id="part-ii-2005-onwards" lang="en">Part II: 2005 onwards</h4>
 		<h4 id="part-ii" lang="fr">2<sup>e</sup> Partie : à partir de 2005</h4>
+		<h4 id="part-ii-2005-onwards-ja" lang="ja">第 2 部：2005 年以降</h4>
         
 <ul class="bibliography">        
         <li>ArchiveReady.com: Website Archivability Testing Tool, 20 August 2015. <a

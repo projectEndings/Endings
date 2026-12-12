@@ -2,54 +2,68 @@
     
     <h1 lang="en">Principles</h1>
     <h1 lang="fr">Principes</h1>
+    <h1 lang="ja">原則</h1>
     
     <h2 lang="en">Endings Principles for Digital Longevity<br/>
         Version 2.2.1, 2023-03-03</h2>
     <h2 lang="fr">Principes du projet Endings pour la longévité numérique<br/>
         Version 2.2.1, 2023-03-03</h2>
+    <h2 lang="ja">デジタル資源の長期的な持続のための Endings 原則<br/>
+        バージョン 2.2.1、2023-03-03</h2>
     
     <main>
         
         <p lang="en">We divide digital projects into five primary components:</p>
         <p lang="fr">Nous divisons les projets numériques en cinq composantes principales :</p> 
+        <p lang="ja">Endings では、デジタル・プロジェクトを次の 5 つの主要な構成要素に分けて考える。</p> 
         
         <ol> 
             
             <li lang="en"><a href="principles.html#data">Data</a></li>
             <li lang="fr"><a href="principles.html#data">Données</a></li> 
+            <li lang="ja"><a href="principles.html#data">データ</a></li> 
             
             <li lang="en"><a href="principles.html#documentation">Documentation</a></li>
             <li lang="fr"><a href="principles.html#documentation">Documentation</a></li> 
+            <li lang="ja"><a href="principles.html#documentation">ドキュメント</a></li> 
             
             <li lang="en"><a href="principles.html#processing">Processing</a></li>
             <li lang="fr"><a href="principles.html#processing">Traitement</a></li> 
+            <li lang="ja"><a href="principles.html#processing">処理</a></li> 
             
             <li lang="en"><a href="principles.html#products">Products</a></li>
             <li lang="fr"><a href="principles.html#products">Produits</a></li> 
+            <li lang="ja"><a href="principles.html#products">成果物</a></li> 
             
             <li lang="en"><a href="principles.html#release-management">Release management</a></li>
-            <li lang="fr"><a href="principles.html#release-management">Gestion des versions</a></li> </ol> 
+            <li lang="fr"><a href="principles.html#release-management">Gestion des versions</a></li>
+            <li lang="ja"><a href="principles.html#release-management">リリース管理</a></li> </ol> 
         
         
         <div id="data">
             
             <h3 lang="en">1 Data</h3>
             <h3 lang="fr">1 Données</h3> 
+            <h3 lang="ja">1 データ</h3> 
             
             <p lang="en">Data is the expression of the source information, knowledge, and expertise of our
                 researchers. The following principles apply to data:
             </p>
             <p lang="fr">Les données sont l'expression de l'information source, de la connaissance et de l'expertise de nos chercheurs. Les principes suivants s'appliquent aux données :</p> 
+            <p lang="ja">データとは、研究者が持つ、元となる情報・知識・専門的知見を表現したものである。データには次の原則を適用する。</p> 
             
             <p lang="en">1.1 Data is stored only in formats that conform to open standards and that are amenable
                 to processing (TEI XML, GML, ODF, TXT).</p>
             <p lang="fr">1.1 Les données sont stockées uniquement dans des formats conformes aux normes des données ouvertes et pouvant être traitées (TEI XML, GML, ODF, TXT).</p> 
+            <p lang="ja">1.1 データは、オープンな標準に準拠し、かつ機械処理に適した形式（TEI XML、GML、ODF、TXT）でのみ保存する。</p> 
             
             <p lang="en">1.2 Data is subject to version control (Subversion, Git).</p>
             <p lang="fr">1.2 Les données sont soumises à un contrôle de version (Subversion, Git).</p> 
+            <p lang="ja">1.2 データはバージョン管理（Subversion、Git）の対象とする。</p> 
             
             <p lang="en">1.3 Data is continually subject to validation and diagnostic analysis.</p>
             <p lang="fr">1.3 Les données font continuellement l'objet d'une validation et d'une analyse diagnostique.</p> 
+            <p lang="ja">1.3 データには、検証（バリデーション）と診断的な分析を継続的に行う。</p> 
         </div>
         
         
@@ -57,40 +71,48 @@
             
             <h3 lang="en">2 Documentation</h3>
             <h3 lang="fr">2 Documentation</h3> 
+            <h3 lang="ja">2 ドキュメント</h3> 
             
             <p lang="en">2.1 Data models, including field names, descriptions, and controlled values, should
                 be clearly documented in a static document that is maintained with the data and forms
                 part of the products.</p>
             <p lang="fr">2.1 Les modèles de données, y compris les noms de champs, les descriptions et les valeurs contrôlées, doivent être clairement documentés dans un document statique qui est conservé avec les données et fait partie des produits.</p> 
+            <p lang="ja">2.1 データモデル（項目名、その説明、統制された値を含む）は、データとともに維持管理され成果物の一部となる静的な文書に、明確に記述すべきである。</p> 
             
             <p lang="en">2.2 All rights and intellectual property issues should be clearly documented. Where
                 possible the Data and Products should be released under open licenses (Creative Commons,
                 GNU, BSD, MPL).</p>
             <p lang="fr">2.2 Toutes les questions relatives aux droits et à la propriété intellectuelle doivent être clairement documentées. Dans la mesure du possible, les données et les produits doivent être diffusés sous licence libre (Creative Commons, GNU, BSD, MPL).</p> 
+            <p lang="ja">2.2 権利と知的財産に関わる事項は、すべて明確に記述すべきである。可能な限り、データと成果物はオープンなライセンス（Creative Commons、GNU、BSD、MPL）で公開すべきである。</p> 
         </div>
         
         <div id="processing">
             
             <h3 lang="en">3 Processing</h3>
             <h3 lang="fr">3 Traitement</h3> 
+            <h3 lang="ja">3 処理</h3> 
             
             <p lang="en">Processing code is written and maintained by the project technical staff, and is also
                 subject to version control. Processing code provides all the following functions:</p>
             <p lang="fr">Le code de traitement est écrit et maintenu par le personnel technique du projet et est également soumis à un contrôle de version. Le code de traitement assure toutes les fonctions suivantes :</p> 
+            <p lang="ja">処理のためのコードは、プロジェクトの技術スタッフが作成・保守し、データと同様にバージョン管理の対象とする。処理のためのコードは、次の機能をすべて備える。</p> 
             
             <p lang="en">3.1 Relentless validation: all processing includes validation/linting of all inputs
                 and
                 outputs and all validation errors should exit the process and prevent further execution
                 until the errors are resolved.</p>
             <p lang="fr">3.1 Validation incessante : tout traitement comprend la validation/<em>linting</em> de toutes les entrées et sorties. Toutes les erreurs de validation doivent arrêter le processus et empêcher la poursuite de l'exécution jusqu'à ce que les erreurs soient résolues.</p> 
+            <p lang="ja">3.1 徹底した検証：すべての処理は、あらゆる入力と出力の検証・静的検査（リント）を含む。検証で誤りが見つかった場合は処理を中断し、誤りが解消されるまで先に進めないようにすべきである。</p> 
             
             <p lang="en">3.2 Continuous integration: any change to the source data requires an entire rebuild
                 of the site (triggered automatically where possible). </p>
             <p lang="fr">3.2 Intégration continue : toute modification des données sources nécessite une reconstruction complète du site (déclenchée automatiquement dans la mesure du possible).</p> 
+            <p lang="ja">3.2 継続的インテグレーション：元データに変更があれば、サイト全体を作り直す（可能な限り自動で実行されるようにする）。</p> 
             
             <p lang="en">3.3 Code is contingent: while code is not expected to have significant longevity,
                 wherever possible, all code should follow Endings principles for data and products.</p>
             <p lang="fr">3.3 Le code est contingent : bien que le code ne soit pas censé avoir une longévité importante, il doit, dans la mesure du possible, respecter les principes « Endings » pour les données et les produits.</p> 
+            <p lang="ja">3.3 コードは暫定的なものである：コード自体が長く残ることは期待しないが、可能な限り、すべてのコードはデータと成果物に関する Endings 原則に従うべきである。</p> 
         </div>
         
         
@@ -98,57 +120,69 @@
             
             <h3 lang="en">4 Products</h3>
             <h3 lang="fr">4 Produits</h3> 
+            <h3 lang="ja">4 成果物</h3> 
             
             <p lang="en">Products are the project outputs intended for end-users, typically in the form of
                 websites
                 or print documents. The following principles apply to products intended for the web:
             </p>
             <p lang="fr">Les produits sont les résultats du projet destinés aux utilisateurs finaux, généralement sous la forme de sites web ou de documents imprimés. Les principes suivants s'appliquent aux produits destinés au web :</p> 
+            <p lang="ja">成果物とは、エンドユーザーに向けたプロジェクトの出力であり、典型的にはウェブサイトや印刷物の形をとる。ウェブ向けの成果物には次の原則を適用する。</p> 
             
             <p lang="en">4.1 No dependence on server-side software: build a static website with no databases,
                 no PHP, no Python.</p>
             <p lang="fr">4.1 Pas de dépendance à l'égard des logiciels côté serveur : créer un site web statique sans bases de données, ni PHP, ni Python.</p> 
+            <p lang="ja">4.1 サーバー側のソフトウェアに依存しない：データベースも PHP も Python も使わない、静的なウェブサイトを構築する。</p> 
             
             <p lang="en">4.2 No boutique or fashionable technologies: use only standards with support across
                 all platforms, whose long-term viability is assured. Our choices are HTML5, JavaScript,
                 and CSS.</p>
             <p lang="fr">4.2 Pas de technologies sur mesure ou à la mode : n'utiliser que des standards avec soutien à travers toutes les plateformes et dont la viabilité à long terme est assurée. Nos choix sont HTML5, JavaScript et CSS.</p> 
+            <p lang="ja">4.2 特殊な技術や流行の技術を使わない：あらゆるプラットフォームが対応し、長期的な存続が確実な標準だけを使う。Endings が選ぶのは HTML5、JavaScript、CSS である。</p> 
             
             <p lang="en">4.3 No dependence on external libraries or services: no JQuery, no AngularJS, no Bootstrap,
                 no Google Search.</p>
             <p lang="fr">4.3 Pas de dépendance de bibliothèques ou de services externes : pas de JQuery, pas d'AngularJS, pas de Bootstrap, pas de Google Search.</p> 
+            <p lang="ja">4.3 外部のライブラリやサービスに依存しない：jQuery、AngularJS、Bootstrap、Google 検索は使わない。</p> 
             
             <p lang="en">4.4 No query strings: every entity in the site has a unique page with a simple URL
                 that will function on any domain or IP address.</p>
             <p lang="fr">4.4 Pas de chaînes de requête : chaque entité du site a une page unique avec une URL simple qui fonctionnera sur n'importe quel domaine ou adresse IP.</p> 
+            <p lang="ja">4.4 クエリ文字列を使わない：サイト内のすべての実体（エンティティ）は、それぞれ固有のページを持つ。そのページの URL は単純で、どのドメインや IP アドレスの下でも機能するものとする。</p> 
             
             <p lang="en">4.5 Inclusion of data: every site should include a documented copy of the source data,
                 so that users of the site can repurpose the work easily.</p>
             <p lang="fr">4.5 Inclusion de données : chaque site devrait inclure une copie documentée des données sources, afin que les utilisateurs du site puissent facilement réutiliser le travail.</p> 
+            <p lang="ja">4.5 データを同梱する：すべてのサイトに、説明を付けた元データの複製を含めるべきである。サイトの利用者が成果を容易に再利用できるようにするためである。</p> 
             
             <p lang="en">4.6 Massive redundancy: every page contains all the components it needs, so that it
                 will function without the rest of the site if necessary, even though doing so means
                 duplicating
                 information across the site.</p>
             <p lang="fr">4.6 Redondance massive : chaque page contient tous les composants dont elle a besoin, de sorte qu'elle puisse fonctionner sans le reste du site si nécessaire, même si cela implique de reproduire l'information sur l'ensemble du site.</p> 
+            <p lang="ja">4.6 大幅な冗長性：どのページも、必要な構成要素をすべてそのページ内に含む。必要な場合に、サイトの他の部分が無くても機能するようにするためである。ただし、そのためにサイト全体で情報が重複することになる。</p> 
             
             <p lang="en">4.7 Graceful failure: every page should still function effectively even in the absence
                 of
                 JavaScript or CSS support.</p>
             <p lang="fr">4.7 Défaillance en douceur : chaque page doit continuer à fonctionner efficacement même en l'absence de support JavaScript ou CSS.</p> 
+            <p lang="ja">4.7 穏やかな縮退：JavaScript や CSS が使えない環境でも、すべてのページが有効に機能すべきである。</p> 
             
             <p lang="en">These principles are tempered by the following concessions:</p>
             <p lang="fr">Ces principes sont tempérés par les concessions suivantes :</p> 
+            <p lang="ja">ただし、これらの原則は次の例外によって緩和される。</p> 
             
             <p lang="en">4.8 Once a fully-working static site is achieved, it may be enhanced by the use of
                 other services such as a server-side indexing tool (Solr, eXist) to support searching
                 and similar functionality.</p>
             <p lang="fr">4.8 Lorsqu'un site statique fonctionne parfaitement, il peut être amélioré par l'utilisation d'autres services tels qu'un outil d'indexation côté serveur (Solr, eXist) pour faciliter la recherche et d'autres fonctionnalités similaires.</p> 
+            <p lang="ja">4.8 完全に動作する静的サイトが出来上がった後であれば、検索などを実現するために、サーバー側の索引作成ツール（Solr、eXist）といった他のサービスを使って機能を拡張してもよい。</p> 
             
             <p lang="en">4.9 The use of an external library may be necessary to support a specific function
                 that is too complex to be coded locally (such as mapping or cryptography). Any such
                 libraries must be open-source and widely-used, and must not themselves have dependencies.</p>
             <p lang="fr">4.9 L'utilisation d'une bibliothèque externe peut s'avérer nécessaire pour prendre en charge une fonction spécifique trop complexe pour être codée localement (comme la cartographie ou la cryptographie). Ces bibliothèques doivent être en accès libre et largement utilisées, et ne doivent pas avoir elles-mêmes de dépendances.</p> 
+            <p lang="ja">4.9 自前で実装するには複雑すぎる特定の機能（地図表示や暗号処理など）のために、外部のライブラリが必要になることがある。そうしたライブラリは、オープンソースで広く使われているものでなければならず、それ自体が他に依存していてはならない。</p> 
         </div>
         
         
@@ -156,36 +190,43 @@
             
             <h3 lang="en">5 Release Management</h3>
             <h3 lang="fr">5 Gestion des versions</h3> 
+            <h3 lang="ja">5 リリース管理</h3> 
             
             <p lang="en">Release management handles the public release of products. These principles apply
                 to release management:</p>
             <p lang="fr">La gestion des versions sert à gérer la diffusion publique des produits. Les principes suivants s'appliquent à la gestion des versions :</p> 
+            <p lang="ja">リリース管理は、成果物の公開を扱う。リリース管理には次の原則を適用する。</p> 
             
             <p lang="en">5.1 Releases should be periodical and carefully planned. The “rolling release” model
                 should be avoided.
             </p>
             <p lang="fr">5.1 Les versions doivent être périodiques et soigneusement planifiées. Le modèle <em>rolling release</em> ou publication continue doit être évité.</p> 
+            <p lang="ja">5.1 リリースは定期的に、慎重に計画して行うべきである。「ローリング・リリース」（随時に更新を出し続ける方式）は避けるべきである。</p> 
             
             <p lang="en">5.2 A release should only be made when the entire product set is coherent, consistent,
                 and complete (passing all validation and diagnostic tests).
                 
             </p>
             <p lang="fr">5.2 Une version ne doit être diffusée que lorsque l'ensemble du produit est cohérent, homogène et complet (c'est-à-dire qu'il a passé avec succès tous les tests de validation et de diagnostic).</p> 
+            <p lang="ja">5.2 リリースは、成果物の全体が首尾一貫し、整合が取れ、完全である（すべての検証と診断のテストに合格している）場合にのみ行うべきである。</p> 
             
             <p lang="en">5.3 Like editions of print works, each release of a web resource should be clearly
                 identified on every page by its build date and some kind of version number.
                 
             </p>
             <p lang="fr">5.3 À l'instar des éditions d'ouvrages imprimés, chaque version d'une ressource web doit être clairement identifiée sur chaque page par sa date de création et un numéro de version.</p> 
+            <p lang="ja">5.3 印刷物の版と同じように、ウェブ資源の各リリースは、すべてのページにビルドの日付と何らかのバージョン番号を示して、明確に識別できるようにすべきである。</p> 
             
             <p lang="en">5.4 Web resources should include detailed instructions for citation, so that end-users
                 can unambiguously cite a specific page from a specific edition.</p>
             <p lang="fr">5.4 Les ressources web doivent inclure des instructions détaillées pour la citation, afin que les utilisateurs finaux puissent citer sans ambiguïté une page spécifique d'une édition spécifique.</p> 
+            <p lang="ja">5.4 ウェブ資源には、引用の仕方を詳しく示すべきである。エンドユーザーが、特定の版の特定のページを曖昧さなく引用できるようにするためである。</p> 
             
             <p lang="en">5.5 URLs for individual resources within a digital publication should persist across
                 editions. Any moved, retired, or deleted resources no longer available at a previously
                 accessible URL should be redirected appropriately.</p>
             <p lang="fr">5.5 Les URL des ressources individuelles d'une publication numérique doivent persister d'une version à l'autre. Toute ressource déplacée, retirée ou supprimée qui n'est plus disponible à une URL précédemment accessible doit être redirigée de manière appropriée.</p> 
+            <p lang="ja">5.5 デジタル出版物の中の個々の資源の URL は、版をまたいで維持すべきである。移動・廃止・削除によって、以前の URL では参照できなくなった資源は、適切に転送（リダイレクト）すべきである。</p> 
         </div>
     </main>
     

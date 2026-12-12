@@ -2,7 +2,9 @@
 <body id="projects" xmlns="http://www.w3.org/1999/xhtml">
     <h1 lang="en">Projects</h1>
 	<h1 lang="fr">Projets</h1>
+	<h1 lang="ja">プロジェクト</h1>
     <h3 lang="en">Building Sustainable Digital Humanities Projects</h3>
+    <h3 lang="ja">持続可能なデジタル・ヒューマニティーズのプロジェクトを作る</h3>
     <main>
 
         <p lang="en">The Endings project began with a portfolio of four long-running University of Victoria
@@ -10,6 +12,7 @@
             achieving sustainability:</p>
 			
 		<p lang="fr">Le projet Endings a commencé avec un portefeuille de quatre projets de longue durée de l'Université de Victoria qui ont servi d’études de cas pour l'élaboration de nos lignes directrices, de nos principes et de nos approches en matière de pérennité :</p>
+		<p lang="ja">Endings プロジェクトは、ヴィクトリア大学で長く続いてきた 4 つのプロジェクトを、持続可能性を実現するための指針・原則・方法を作り上げる試験台とすることから始まった。</p>
 
 		
 			
@@ -26,12 +29,19 @@
 			<li><a href="https://mariage.uvic.ca/">Le Mariage sous l’Ancien Régime</a></li>
 			<li><a href="https://mapoflondon.uvic.ca">The Map of Early Modern London</a></li>
 		</ul>
+		<ul lang="ja">
+		    <li><a href="https://graves.uvic.ca">The Robert Graves Diary</a></li>
+		    <li>The Nxa’amxcín Database and Dictionary（現在は非公開）</li>
+		    <li><a href="https://mariage.uvic.ca/">Le Mariage sous l’Ancien Régime</a></li>
+		    <li><a href="https://mapoflondon.uvic.ca">The Map of Early Modern London</a></li>
+		</ul>
 		
 		
         <p lang="en">These original projects are described below. As the Endings work has proceeded, other digital
             projects have been <q>adopted</q> as Endings exemplars:</p>
 		
 		<p lang="fr">Ces projets originaux sont décrits ci-dessous. Au fur et à mesure de l'évolution des travaux sur le projet Endings, d'autres projets numériques ont été « adoptés » en tant qu'exemples de la mise en œuvre des principes du projet :</p>
+		<p lang="ja">これら当初のプロジェクトについては、以下で説明する。Endings の仕事が進むにつれ、ほかのデジタル・プロジェクトも Endings の模範例として<q>迎え入れられ</q>てきた。</p>
 	
 			
         <ul lang="en">
@@ -85,11 +95,33 @@
 		            BRITANNICA ELEVENTH EDITION 1910-1911 </a></li>
 		    <li><a href="https://hcmc.uvic.ca/project/vicensus/">Vancouver Island Historical Census Data</a></li>
 		</ul>
+		<ul lang="ja">
+		    <li><a href="becklectures.uvic.ca">The Beck Lecture Series</a></li>
+		    <li><a href="http://hcmc.uvic.ca/project/bbti">The British Book Trade Index</a></li>
+		    <li><a href="https://hcmc.uvic.ca/project/closereading/">The Close Reading of Poetry: A Practical Introduction and Guide to Explication</a></li>
+		    <li><a href="https://bcgenesis.uvic.ca">The Colonial Despatches of Vancouver Island and British Columbia</a></li>
+		    <li><a href="https://confederation.uvic.ca">Confederation Debates 1865-1949</a></li>
+		    <li><a href="https://dvpp.uvic.ca">Digital Victorian Periodical Poetry</a></li>
+		    <li><a href="https://francotoile.uvic.ca">Francotoile</a></li>
+		    <li><a href="https://hcmc.uvic.ca/journal">The HCMC Journal</a></li>
+		    <li><a href="https://khasi.uvic.ca/">Healing Forests</a></li>
+		    <li>Kwakwendahchondiahk: Projet de dictionnaire wendat | Wendat Dictionary Project（サイトは未公開）</li>
+		    <li><a href="https://loi.uvic.ca/archive/">The Landscapes of Injustice Archive</a></li>
+		    <li><a href="https://lemdo.uvic.ca/">Linked Early Modern Drama Online (LEMDO)</a></li>
+		    <li><a href="https://johnkeats.uvic.ca">Mapping Keat’s Progress</a></li>
+		    <li><a href="https://majw.uvic.ca/">Medieval Anglo-Jewish Women</a></li>
+		    <li><a href="https://myndir.uvic.ca">My Norse Digital Image Repository</a></li>
+		    <li><a href="https://hcmc.uvic.ca/project/myths/">Myths on Maps</a></li>
+		    <li><a href="https://winnifredeatonarchive.org/">The Winnifred Eaton Archive</a></li>
+		    <li><a href="https://eb11.uvic.ca/">THEN &amp; NOW: Romantic-Era Poets in the ENCYCLOPÆDIA BRITANNICA ELEVENTH EDITION 1910-1911</a></li>
+		    <li><a href="https://hcmc.uvic.ca/project/vicensus/">Vancouver Island Historical Census Data</a></li>
+		</ul>
 		
         <p lang="en">And of course this Endings site itself is naturally Endings-compliant:</p>
         
 		<p lang="fr">Et bien sûr, ce site Endings est lui-même conforme aux principes Endings :
 </p>
+		<p lang="ja">そしてもちろん、この Endings のサイト自体も Endings に準拠している。</p>
 		
         <ul>
             <li><a href="https://endings.uvic.ca/">The Endings Project</a></li>
@@ -103,6 +135,7 @@
             now hosted elsewhere and is no longer Endings-compliant.</p>
 			
 		<p lang="fr">La plupart de ces derniers projets en sont encore à leurs débuts, et un ou deux d'entre eux ne font que commencer. En fait, il est beaucoup plus facile de concevoir un projet à partir de zéro en pensant à sa longévité que de sauver ou de retravailler un ancien projet qui a été longtemps actif. Un projet supplémentaire, le <cite>Scandinavian Canadian Studies Journal</cite>, était à l'origine un site conforme aux principes Endings, mais en raison d'un changement de rédacteur en chef, il est désormais hébergé ailleurs et n'est plus compatible avec ces principes.</p>
+		<p lang="ja">これらのプロジェクトの大半は今も活動の盛りにあり、始まったばかりのものも 1 つか 2 つある。実のところ、長年続いてきた古いプロジェクトを救い出したり作り直したりするより、最初から長期的な持続を念頭に置いて設計するほうがはるかに容易である。もう 1 つのプロジェクト <i>Scandinavian Canadian Studies Journal</i> は、もとは Endings のサイトであったが、編集者の交代により現在は別の場所で運営されており、もはや Endings には準拠していない。</p>
 
         
         <div id="map-of-early-modern-london">
@@ -111,6 +144,7 @@
             >MoEML</a>) has four distinct projects:</p>
 		
 		<p lang="fr">Le Map of Early Modern London (<a href="https://mapoflondon.uvic.ca/index.htm">MoEML</a>) comprend quatre projets distincts :</p>	
+		<p lang="ja">The Map of Early Modern London（<a href="https://mapoflondon.uvic.ca/index.htm">MoEML</a>）は、4 つの別々のプロジェクトから成る。</p>	
 			
         <ul lang="en">
             <li>a digital edition of the <a href="https://mapoflondon.uvic.ca/map.htm">1561 Agas
@@ -132,12 +166,19 @@
 			<li>et une édition en plusieurs versions du <a href="https://mapoflondon.uvic.ca/stow.htm">Survey of London de John Stow</a>.</li>
 
 		</ul>
+		<ul lang="ja">
+		    <li><a href="https://mapoflondon.uvic.ca/map.htm">1561 年の木版によるロンドン図（Agas Map）</a>のデジタル・エディション</li>
+		    <li>ロンドンの人物・場所・事項・用語の<a href="https://mapoflondon.uvic.ca/mdtEncyclopedia.htm?listType=subcategory">事典</a>と<a href="https://mapoflondon.uvic.ca/gazetteer_a.htm">解説付き地名辞典</a></li>
+		    <li>ロンドンの地名を豊富に含む、マークアップしたテキストの<a href="https://mapoflondon.uvic.ca/mdtPrimarySourceLibrary.htm?listType=subcategory">ライブラリ</a></li>
+		    <li>John Stow の <a href="https://mapoflondon.uvic.ca/stow.htm">Survey of London</a> の、複数の版を収めたエディション</li>
+		</ul>
 		
 		
 		
         <p lang="en">These four projects draw data from MoEML’s five databases:</p>
 		
 		<p lang="fr">Ces quatre projets puisent leurs données dans les cinq bases de données du MoEML :</p>
+		<p lang="ja">これら 4 つのプロジェクトは、MoEML の 5 つのデータベースからデータを引いている。</p>
 
 		
         <ul lang="en">
@@ -165,16 +206,25 @@
 			<li>et un <a href="https://mapoflondon.uvic.ca/GLOSS1.htm">Glossaire</a> de termes relatifs à la Londres du début de l'ère moderne.</li>
 
 		</ul>
+		<ul lang="ja">
+		    <li>場所（通り、地点、劇場、居酒屋、教会、区、地形など）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaLocation.htm?listType=subcategory">場所誌（Placeography）</a></li>
+		    <li>近世のロンドンの人々（歴史上の人物と文学上の人物）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaPersonography.htm?listType=subcategory">人物誌（Personography）</a></li>
+		    <li>組織（同業組合やその他の法人など）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaOrganization.htm">組織誌（Orgography）</a></li>
+		    <li>一次資料と二次資料の<a href="https://mapoflondon.uvic.ca/GLOSS1.htm">文献目録</a></li>
+		    <li>近世のロンドンに関わる用語の<a href="https://mapoflondon.uvic.ca/GLOSS1.htm">用語集</a></li>
+		</ul>
 		
         <p lang="en">Map of Early Modern London is on <a href="https://www.facebook.com/pages/The-Map-of-Early-Modern-London/317355293645"
                 >Facebook</a>. </p>
 			
 		<p lang="fr">Le Map of Early Modern London se trouve sur <a href="https://www.facebook.com/pages/The-Map-of-Early-Modern-London/317355293645">Facebook</a>.</p>
+		<p lang="ja">The Map of Early Modern London は <a href="https://www.facebook.com/pages/The-Map-of-Early-Modern-London/317355293645">Facebook</a> にもある。</p>
 			
 			
 			
         <h3 id="in-the-news" lang="en">In the News</h3>
 		<h3 id="dans-les-medias" lang="fr">Dans les médias</h3>
+		<h3 id="in-the-news-ja" lang="ja">報道</h3>
 		
 		
         <p lang="en"><a
@@ -182,6 +232,7 @@
                 >April 9, 2015 – “An Interactive Map of Shakespeare’s London” by Tanvi Misra</a></p>
 				
 		<p lang="fr"><a  href="https://www.citylab.com/equity/2015/04/an-interactive-map-of-shakespeares-london/390060/">April 9, 2015 – “An Interactive Map of Shakespeare’s London” by Tanvi Misra</a></p>
+		<p lang="ja"><a href="https://www.citylab.com/equity/2015/04/an-interactive-map-of-shakespeares-london/390060/">2015 年 4 月 9 日 – “An Interactive Map of Shakespeare’s London”（Tanvi Misra）</a></p>
 	
         <p lang="en"><a
                 href="http://www.ctvnews.ca/lifestyle/interactive-maps-show-travellers-shakespeare-s-london-hugo-s-france-1.2323442"
@@ -189,6 +240,7 @@
                 France”</a></p>
 				
 		<p lang="fr"><a href="http://www.ctvnews.ca/lifestyle/interactive-maps-show-travellers-shakespeare-s-london-hugo-s-france-1.2323442">April 12, 2015 – “Interactive maps show travellers Shakespeare’s London, Hugo’s France”</a></p>
+		<p lang="ja"><a href="http://www.ctvnews.ca/lifestyle/interactive-maps-show-travellers-shakespeare-s-london-hugo-s-france-1.2323442">2015 年 4 月 12 日 – “Interactive maps show travellers Shakespeare’s London, Hugo’s France”</a></p>
 		
 		
         <p lang="en"><a
@@ -197,6 +249,7 @@
 			
 		
 		<p lang="fr"><a href="http://www.cbc.ca/news/canada/british-columbia/shakespeare-s-london-mapped-online-by-uvic-researchers-1.3046122">Apr 23, 2015 – “Shakespeare’s London mapped online by UVic researchers”</a>	</p>
+		<p lang="ja"><a href="http://www.cbc.ca/news/canada/british-columbia/shakespeare-s-london-mapped-online-by-uvic-researchers-1.3046122">2015 年 4 月 23 日 – “Shakespeare’s London mapped online by UVic researchers”</a></p>
 			
 			</div>
         
@@ -208,6 +261,7 @@
             <p lang="fr">
                 Doit-on se marier ? La question de Panurge s’avère incontournable en Occident, surtout à partir des Contre-réformes. Des débuts du Concile de Trente en 1545 jusqu’à la fin du règne de Louis XIV en 1715, les tentatives de renouveler le mariage se heurtent en France à l’intervention croissante de la monarchie dans cette institution dominée auparavant par l’Église. La rencontre entre ces deux autorités fut tumultueuse mais propice au foisonnement des documents qui font l’objet de ce site : l’imaginaire nuptial se compose de divers genres textuels, chacun ayant son caractère propre, mais tous traitant des peurs, des désirs et des fantasmes au sujet de l’union conjugale dans le contexte des grands remous dans la pensée et les pratiques religieuses, politiques, sociales et culturelles de la première modernité (XVIe-XVIIIe siècles).   
             </p>
+            <p lang="ja">結婚すべきか。ラブレーの描くパニュルジュが発したこの問いは、西洋において、とりわけ対抗宗教改革の時期以降、避けて通れないものとなった。1545 年のトリエント公会議の開始から 1715 年のルイ 14 世の治世の終わりまで、フランスで結婚を刷新しようとする試みは、それまで教会が支配していた制度に王権がますます介入するという事態に直面した。この 2 つの権威の出会いは波乱に満ちたものであったが、同時に、このサイトが扱う文書が数多く生まれる素地ともなった。<q>婚姻の想像界</q>は、それぞれに性格の異なるさまざまなテキストのジャンルから成るが、いずれも、近世（16〜18 世紀）の宗教・政治・社会・文化の思想と慣行の大きな変動の中で、夫婦の結びつきをめぐる不安・欲望・空想を扱っている。</p>
             
             <p lang="en">
                 This virtual anthology is first and foremost rooted in polemical discourse on marriage, which is divided into three chronological sections. Between around 1570 and 1630, misogynist and misogamist satire flourished: the topoi of the Middle Ages were renewed through pseudo-scientific glosses on medical discourse and cultural comparisons inspired by the travel literature of explorers. Traditional historical and mythological allusions were also revived to fuel criticism of women and marriage. When this <q>new polemics</q> disappeared from the world of textual publishing in the 1630s, the satire directed against shrews and their cuckolded husbands was recovered in engravings; we have provided over 70 examples. Relegated to these popular images until the last quarter of the century, satire on women and marriage was again revived in certain works of fiction and in the theatre from the 1680s onwards.
@@ -216,6 +270,7 @@
             <p lang="fr">
                 Cette anthologie virtuelle est tout d’abord ancrée dans la parole polémique relative au mariage, déployée en trois tranches chronologiques. Entre 1570 environ et 1630, la satire misogyne et misogame connaît une floraison importante : les topoi du Moyen Âge se renouvellent grâce à des gloses pseudo-savantes sur le discours médical et des comparaisons culturelles inspirées par les récits de voyage d’exploration. Les allusions historiques et mythologiques traditionnelles sont également ravivées pour mieux alimenter la critique des femmes et du mariage. Quand cette nouvelle polémique disparaît du monde de l’édition textuelle aux années 1630, la satire dirigée contre les mégères et leurs maris cocus se récupère dans les gravures ; nous en fournissons plus de 70 exemples. Reléguée à ces images populaires jusqu’au dernier quart du siècle, la satire de la femme et du mariage fait encore peau neuve dans certains ouvrages de fiction et au théâtre dès les années 1680.
             </p>
+            <p lang="ja">このデジタル・アンソロジーは、何よりもまず、結婚をめぐる論争的な言説に根ざしており、その言説は年代順に 3 つの部分に分かれる。1570 年頃から 1630 年頃にかけて、女性嫌悪と結婚嫌悪の風刺が盛んになった。中世の常套表現が、医学的言説への疑似科学的な注解や、探検家の旅行記に着想を得た文化の比較を通じて刷新された。歴史や神話への伝統的な言及も、女性と結婚への批判を煽るために再び用いられた。この<q>新しい論争</q>が 1630 年代にテキストの出版の世界から姿を消すと、口やかましい妻と寝取られ夫に向けた風刺は版画に引き継がれた。その例を 70 点以上収めている。世紀の最後の四半期までこうした大衆的な図像に追いやられていた女性と結婚への風刺は、1680 年代以降、一部の物語作品や演劇で再び息を吹き返した。</p>
             
             <p lang="en">
                 While misogyny was present in varying degrees in the criticism of marriage throughout the century, the valorization of wives was evident in the textual production emanating from the salons, especially from the 1650s onwards under the influence of the movement known as <i>Préciosité</i>. The celebration of women received a further boost when fairy tales became fashionable at the turn of the eighteenth century; in both cases, the success of women writers was a key element. Between the 1640s and 1670s, even Catholic treatises on marriage praised women and supported both members of the couple in the face of the challenges of marriage, which was usually arranged.
@@ -224,6 +279,7 @@
             <p lang="fr">
                 Si la misogynie est présente à divers degrés dans la critique du mariage tout au long du siècle, la valorisation des épouses se manifeste dans la production textuelle émanant des salons, ce surtout à partir des années 1650 sous l’influence du mouvement précieux. La célébration de la femme connaît un nouvel élan lorsque les contes de fée deviennent à la mode au tournant du XVIIIe siècle ; dans les deux cas, le succès des écrivaines y est pour beaucoup. Entre les années 1640 et 1670, même les traités catholiques sur le mariage font l’éloge de la femme et soutiennent les deux membres du couple devant le défi que représente le mariage, la plupart du temps forcé. 
             </p>
+            <p lang="ja">結婚への批判には、世紀を通じて程度の差はあれ女性嫌悪が見られたが、一方でサロンから生まれたテキストには、妻を高く評価する姿勢がはっきりと表れていた。とりわけ 1650 年代以降、<i>プレシオジテ</i>と呼ばれる動きの影響のもとでその傾向が顕著であった。女性の称揚は、18 世紀への変わり目に妖精物語が流行したことで、さらに勢いを得た。どちらの場合も、女性作家の成功が鍵となった。1640 年代から 1670 年代にかけては、カトリックの結婚論でさえ女性を称え、たいていは取り決めによって結ばれる結婚という試練に向き合う夫婦の双方を支えた。</p>
             
             <p lang="en">
                 By the end of the seventeenth century, however, Catholic treatises and worldly discourse reverted to a distrust of women as responsible for the evils of marriage, a reflection of the trend we see in novels and theatre too. The tension between these two trends intensified: some texts and images emphasized women's moral weakness, while others stress women's strength of character and creativity. What they have in common is a scathing critique of the institution of marriage.
@@ -232,6 +288,7 @@
             <p lang="fr">
                 Toujours est-il qu’à la fin du XVIIe siècle, les traités catholiques et le discours mondain reviennent à la méfiance de la femme tenue responsable des maux du mariage, un reflet du courant que nous observons dans les romans et au théâtre aussi. La tension entre ces deux tendances s’intensifie : certains textes et images soulignent la faiblesse morale de la femme tandis que d’autres insistent sur la force de caractère et la créativité féminines. Ce qu’elles ont en commun est une critique acerbe de l’institution du mariage. 
             </p>
+            <p lang="ja">しかし 17 世紀の終わりには、カトリックの結婚論も社交界の言説も、結婚の害悪の責任を女性に負わせる不信へと立ち戻った。これは小説や演劇にも見られる傾向を映している。この 2 つの傾向の間の緊張は強まった。女性の道徳的な弱さを強調するテキストや図像がある一方で、女性の性格の強さと創造性を強調するものもあった。両者に共通するのは、結婚という制度への痛烈な批判である。</p>
             
             <p lang="en">
                 The examination of marriage since the sixteenth century, developed from various angles in the seventeenth, prepared the ground for the emerging models of the eighteenth century: on the one hand, the easy divorce, freed from traditional Catholic constraints, proposed by certain jurists even before the Revolution; on the other, the love matches and harmonious family relationships affecting all levels of society. These divergent visions are the result of the evolution of ideas about married life throughout early modernity – ideas that persist in various forms today.
@@ -240,6 +297,7 @@
             <p lang="fr">
                 La mise en examen du mariage depuis le XVIe siècle, développée sous divers angles au XVIIe, a préparé le terrain aux modèles émergents du XVIIIe siècle : d’une part, le divorce facile, libéré des contraintes catholiques traditionnelles, proposé par certains juristes même avant la Révolution ; de l’autre, le portrait du mariage amoureux et des relations de famille harmonieuses touchant à tous les niveaux sociaux. Ces imaginaires divergents sont le fruit de l’évolution des idées sur l’union conjugale tout au long de la première modernité – des idées qui persistent sous différentes formes de nos jours.
             </p>
+            <p lang="ja">16 世紀以来の結婚の検討は、17 世紀にさまざまな角度から深められ、18 世紀に現れる新しいモデルの土台を築いた。一方には、革命以前から一部の法学者が提案していた、カトリックの伝統的な束縛から解き放たれた容易な離婚があり、他方には、社会のあらゆる階層に及ぶ恋愛結婚と調和の取れた家族関係があった。こうした異なる構想は、近世を通じて結婚生活をめぐる考え方が変化した結果であり、その考え方は、形を変えて今日まで残っている。</p>
             
             <p lang="en">
                 Please note that the aim of this anthology is not only to create a corpus of texts and images of marriage during the <i>Ancien Régime</i>, but also to explore the potential of virtual scholarly publishing, hence the regular addition of notes, references linked to our index of proper names, bibliographical entries, links to resources external to the site, articles commenting on the corpus, and textual analyses using our search engine. Le mariage sous l’Ancien Régime is also a case study in The Endings Project: Concluding, Archiving, and Preserving Digital Projects for Long-Term Usability, funded, as was the anthology, by the Insight program of the <a href="https://www.sshrc-crsh.gc.ca/">Social Sciences and Humanities Research Council of Canada</a>.
@@ -248,6 +306,7 @@
             <p lang="fr">
                 Il est à noter que cette anthologie a pour but non seulement de créer un corpus de textes et d’images au sujet du mariage sous l’Ancien Régime, mais aussi d’explorer les potentialités de l’édition savante virtuelle, d’où le rajout à un rythme régulier de notes, de références reliés à notre index de noms propres, d’entrées bibliographiques, de liens à des ressources externes au site, d’articles commentant le corpus et d’analyses textuelles grâce à notre engin de recherche. Le mariage sous l’Ancien Régime est aussi un étude de cas participant au projet <a href="https://endings.uvic.ca/">Endings: Concluding, Archiving, and Preserving Digital Projects for Long-Term Usability</a>, financé, comme l’anthologie l’a été, par le programme Savoir du <a href="https://www.sshrc-crsh.gc.ca/">Conseil de recherches en sciences humaines du Canada</a>.
             </p>
+            <p lang="ja">このアンソロジーの目的は、<i>アンシャン・レジーム</i>期の結婚に関するテキストと図像の資料体を作ることだけでなく、デジタルによる学術出版の可能性を探ることにもある。そのため、注、固有名詞の索引に結び付いた参照、文献目録の項目、サイト外の資料へのリンク、資料体を論じる論文、検索エンジンを用いたテキストの分析を、定期的に追加している。Le mariage sous l’Ancien Régime は、The Endings Project: Concluding, Archiving, and Preserving Digital Projects for Long-Term Usability の事例研究の 1 つでもある。Endings プロジェクトも、このアンソロジーと同じく、<a href="https://www.sshrc-crsh.gc.ca/">カナダ社会科学・人文学研究会議</a>の Insight プログラムの助成を受けている。</p>
             
             <p lang="en">
                 Reproduction rights for the engravings were purchased from the Bibliothèque Nationale de France. The other elements of the site (the contributions of the editors, the transcriptions of the texts, the encoding and the code) are distributed under the terms of this licence: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en">Creative Commons Attribution - Noncommercial - No Derivative Works 4.0 Canada</a>. 
@@ -256,6 +315,7 @@
             <p lang="fr">
                 Les droits de reproduction des gravures ont été achetés à la Bibliothèque Nationale de France. Les autres éléments du site (les contributions des éditeurs, les transcriptions des textes, l'encodage et le code) sont distribués sous les termes de cette licence : <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr">Creative Commons - Attribution - Pas d’Utilisation Commerciale - Pas de Modification 4.0 Canada</a>.
             </p>
+            <p lang="ja">版画の複製権はフランス国立図書館から購入した。サイトのその他の要素（編者の寄稿、テキストの翻字、エンコーディングとコード）は、<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en">クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 カナダ</a>のライセンス条件のもとで提供している。</p>
         
         </div>
         
@@ -263,6 +323,7 @@
         
         <h3 lang="en">Nxaʔamxčín Database and Dictionary</h3>
 		<h3 lang="fr">Nxaʔamxčín Database and Dictionary</h3>
+		<h3 lang="ja">Nxaʔamxčín Database and Dictionary</h3>
         <p lang="en">This is a database of words and phrases from the Nxaʔamxčín language (sometimes referred
             to in English as Moses, or Moses-Columbia Salish). The purpose of this database is to
             pull together all the materials on Nxaʔamxčín compiled by M. Dale Kinkade and Ewa
@@ -270,6 +331,7 @@
             language. The goals of the project are as follows:</p>
 		
 		<p lang="fr">Il s'agit d'une base de données de mots et d'expressions de la langue Nxaʔamxčín (parfois appelée en anglais Moses, ou Moses-Columbia Salish). L'objectif est de rassembler tous les documents sur le Nxaʔamxčín compilés par M. Dale Kinkade et Ewa Czaykowska-Higgins, deux linguistes qui ont travaillé en étroite collaboration avec des locuteurs dont le Nxaʔamxčín est la langue maternelle. Les objectifs du projet sont les suivants :</p>
+		<p lang="ja">これは Nxaʔamxčín 語（英語では Moses、あるいは Moses-Columbia Salish と呼ばれることもある）の語と句のデータベースである。このデータベースの目的は、この言語の母語話者と緊密に協力した 2 人の言語学者、M. Dale Kinkade と Ewa Czaykowska-Higgins が集めた Nxaʔamxčín 語の資料のすべてを 1 つにまとめることである。プロジェクトの目標は次のとおりである。</p>
 	
 			
         <ul lang="en">
@@ -288,6 +350,13 @@
 			<li>servir de source pour le vocabulaire et les expressions Nxaʔamxčín ;</li>
 			<li>servir de source pour la création d'un dictionnaire Nxaʔamxčín en format imprimé ;</li>
 			<li>servir de modèle pour le rôle de la numérisation dans la préservation et la revitalisation des langues.</li>
+		</ul>
+		<ul lang="ja">
+			<li>これらの資料を、カードやノートに収めたままにせず、Nxaʔamxčín の共同体が利用でき、容易に参照できるようにすること</li>
+			<li>学習者・教師・話者・言語学者のための、検索できるツールとなること</li>
+			<li>Nxaʔamxčín 語の語彙と句の典拠となること</li>
+			<li>印刷版の Nxaʔamxčín 語辞書を作るための典拠となること</li>
+			<li>言語の保存と再活性化においてデジタル化が果たす役割のモデルとなること</li>
 		</ul>
         
         </div>
@@ -312,6 +381,7 @@
 		L'édition numérique du Journal de Robert Graves créé à l'Université de Victoria est depuis longtemps considérée comme un projet pionnier de publication en XML. Débutant par un projet pilote de balisage en 2001 (toujours utilisé comme exemple à des fins de formation par la TEI), il a évolué vers une édition complète des journaux de Robert Graves de 1935 à 1939 et a été l'un des premiers projets construits sur le système de base de données XML eXist, aujourd'hui largement utilisé. Fruit d'une collaboration entre le département d'anglais de l'Université de Victoria, le HCMC et les bibliothèques de l'Université de Victoria (dont les collections spéciales conservent le manuscrit original), il a été largement cité et référencé comme un projet modèle dans le domaine des humanités numériques depuis sa première publication en 2004. La base de données a été partagée avec succès avec le Trinity College de Dublin. Le site a été réécrit pour être conforme aux principes Endings et a été le premier de nos sites Endings à être transféré vers un hébergement d'archives à long terme à la bibliothèque de l'Université de Victoria.
 
 		</p>
+		<p lang="ja">ヴィクトリア大学による Robert Graves Diary のデジタル・エディションは、XML による出版の先駆的なプロジェクトとして長く知られてきた。2001 年のマークアップの試験プロジェクト（今も TEI が研修の例として使っている）に始まり、1935 年から 1939 年までの Robert Graves の日記の完全な版へと発展した。また、今では広く使われている XML データベース eXist の上に作られた、最初期のプロジェクトの 1 つでもあった。ヴィクトリア大学の英文学科、HCMC、そして原本の手稿を特別コレクションに所蔵するヴィクトリア大学図書館の共同によるもので、2004 年の最初の公開以来、デジタル・ヒューマニティーズの分野の模範的なプロジェクトとして広く引用・参照されてきた。データベースをダブリン大学トリニティ・カレッジと共有することにも成功した。サイトは Endings に準拠するよう書き直され、Endings のサイトとして初めて、ヴィクトリア大学図書館による長期のアーカイブ・ホスティングに移行した。</p>
 		
         </div>
         

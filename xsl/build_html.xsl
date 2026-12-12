@@ -164,13 +164,19 @@
     
     <!-- *********** LANG TEMPLATES *********************** -->   
     <xd:doc>
-        <xd:desc>If there's no French content, don't bother with the 
-        language switcher.</xd:desc>
+        <xd:desc>If there's no content in any language other than English, 
+        don't bother with the language switcher. Otherwise, only include 
+        the buttons for languages that actually appear in the page content.</xd:desc>
     </xd:doc>
     <xsl:template match="aside">
         <xsl:param name="currDoc" as="document-node()" tunnel="yes"/>
-        <xsl:if test="$currDoc//main/descendant::*[@lang='fr']">
-            <xsl:next-match/>
+        <xsl:variable name="pageLangs" as="xs:string*" 
+            select="distinct-values($currDoc//main/descendant::*/@lang)"/>
+        <xsl:if test="some $l in $pageLangs satisfies $l ne 'en'">
+            <xsl:copy>
+                <xsl:apply-templates select="@*"/>
+                <xsl:apply-templates select="node()[not(self::span[input/@value][not(input/@value = ('en', $pageLangs))])]"/>
+            </xsl:copy>
         </xsl:if>
     </xsl:template>
     

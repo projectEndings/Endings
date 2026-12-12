@@ -2,8 +2,10 @@
 <body id="about" xmlns="http://www.w3.org/1999/xhtml">
     <h1 lang="en">About Us</h1>
     <h1 lang="fr">À Propos</h1>
+    <h1 lang="ja">概要</h1>
     <h2 lang="en">Building Sustainable Digital Humanities Projects</h2>
     <h2 lang="fr">Construire des projets durables en humanités numériques</h2>
+    <h2 lang="ja">持続可能なデジタル・ヒューマニティーズのプロジェクトを作る</h2>
     <main>
         <p lang="en">Despite the thousands of digital projects launched during the past 20 years, <a
                 href="https://www.bbc.com/news/science-environment-31450389">experts warn of a new
@@ -15,6 +17,7 @@
                 mettent en garde contre un nouvel <q>âge des ténèbres numérique</q></a>, car notre
             capacité à produire des informations numériques continue de dépasser notre capacité à
             préserver et à accéder à ces connaissances sur le long terme.</p>
+        <p lang="ja">過去 20 年の間に何千ものデジタル・プロジェクトが立ち上げられてきた。それにもかかわらず、<a href="https://www.bbc.com/news/science-environment-31450389">専門家は新たな<q>デジタル暗黒時代</q>を警告している</a>。デジタル情報を生み出す力が、その知識を長期にわたって保存し利用できるようにする力を上回り続けているからである。</p>
         <p lang="en">These challenges extend across many domains, but they are particularly pressing
             for digital humanities (DH) projects. The challenge of preserving and future-proofing
             these projects—many based on boutique technologies and customized code—jeopardizes their
@@ -29,12 +32,14 @@
             technologies viables afin de pouvoir collecter, préserver et fournir un accès convivial
             plus longtemps que la durée de vie estimée à 10 ans de la plupart des formats
             actuels.</p>
+        <p lang="ja">こうした課題は多くの分野に及ぶが、デジタル・ヒューマニティーズ（DH）のプロジェクトにとっては特に差し迫っている。これらのプロジェクトは、その多くが特殊な技術や独自に作り込んだコードに基づいており、保存して将来も使える状態に保つことが難しく、その存続が危ぶまれている。これらのプロジェクトの恩恵を受け続けるには、実際に機能する手順と技術に投資し、現在のほとんどの形式の推定寿命である 10 年を超えて、収集・保存し、使いやすい形で提供できるようにしなければならない。</p>
         <p lang="en">While a growing body of research on the closure and preservation of digital
             projects identifies the urgency and scale of these challenges, few practical solutions
             have been offered.</p>
         <p lang="fr">Alors qu'un nombre croissant de recherches sur la clôture et la préservation
             des projets numériques met en évidence l'urgence et l'ampleur de ces défis, peu de
             solutions pratiques ont été proposées.</p>
+        <p lang="ja">デジタル・プロジェクトの終了と保存に関する研究は増えつつあり、これらの課題の緊急性と規模を指摘しているが、実践的な解決策はほとんど示されてこなかった。</p>
         <p lang="en">The University of Victoria’s extensive experience with a broad variety of SSHRC
             and CFI-funded DH projects over the past 15 years gives our team a unique perspective to
             consider these questions. Each of our funded DH projects has well-developed scholarly
@@ -47,6 +52,7 @@
             développé, utile à la communauté savante dans un avenir prévisible, et chacun pose des
             problèmes différents et représentatifs pour la conservation numérique durable et la
             facilité d’utilisation.</p>
+        <p lang="ja">ヴィクトリア大学は、過去 15 年にわたり、SSHRC や CFI の助成を受けた多様な DH プロジェクトに携わってきた。この幅広い経験が、私たちのチームに、これらの問いを考えるための独自の視点を与えている。私たちが助成を受けて進めてきた各 DH プロジェクトは、予見しうる将来にわたって研究者コミュニティに役立つ、よく練られた学術的な内容を持つ。そして、デジタル資源を保存して使える状態に保ち続けるうえで、それぞれに異なる典型的な問題を抱えている。</p>
         <p lang="en">Our multidisciplinary team, including <a href="people.html#humanities-faculty"
                 >research faculty</a> from several disciplines, <a href="people.html#programmers"
                 >programmers</a>, and <a href="people.html#librarians">digital librarians</a>, has
@@ -60,6 +66,7 @@
             théorique et pratique collective des géohumanités, du balisage multimédia, de la
             documentation sur les langues menacées, de l'édition textuelle, de la publication
             numérique et de l'encodage de textes.</p>
+        <p lang="ja">私たちの学際的なチームは、複数の分野の<a href="people.html#humanities-faculty">教員</a>、<a href="people.html#programmers">プログラマー</a>、<a href="people.html#librarians">デジタル・ライブラリアン</a>などから成り、地理人文学、マルチメディアのマークアップ、危機言語の記録、本文の校訂、デジタル出版、テキスト・エンコーディングについて、理論と実践の経験をチーム全体として備えている。</p>
         <p lang="en">Using case studies that address the following research questions, we have
             developed practical strategies for concluding and preserving scholarly digital projects,
             and for maintaining long-term usability across a representative range of disciplines and
@@ -68,10 +75,12 @@
             suivantes, nous avons développé des stratégies pratiques pour conclure et préserver les
             projets numériques et pour maintenir l’ergonomie à long terme à travers une gamme
             représentative de disciplines et de méthodologies de DH.</p>
+        <p lang="ja">次の研究上の問いに取り組む事例研究を通じて、私たちは、代表的な各種の分野や DH の方法論にわたり、学術的なデジタル・プロジェクトを終わらせて保存し、長期的に使える状態に保ち続けるための実践的な方策を作り上げてきた。</p>
         <p lang="en">To learn more about our individual projects, visit our <a href="projects.html"
                 >projects</a> page.</p>
         <p lang="fr">Pour en savoir plus sur nos projets individuels, consultez notre page <q><a
                     href="projects.html">Projets</a></q>.</p>
+        <p lang="ja">個々のプロジェクトについては、<a href="projects.html">プロジェクト</a>のページをご覧いただきたい。</p>
         <ul>
             <li lang="en"><strong>How do and how should DH projects conclude</strong>? The dynamic
                 nature of digital data lends itself to new and promising possibilities, and the
@@ -86,6 +95,7 @@
                 que notre recherche académique se poursuit, les projets, même numériques, doivent se
                 terminer. Nous avons étudié les stratégies et les points de repère permettant de
                 clôturer les projets en DH.</li>
+            <li lang="ja"><strong>DH のプロジェクトは、どのように終わるのか。どのように終わるべきなのか。</strong> デジタル・データは動的な性質を持つため、新しく有望な可能性が開ける。また、デジタル環境は絶えず姿を変えるため、何をもって出版の完了とするかも定まりにくくなる。こうした誘惑はあっても、研究と学問が続く一方で、プロジェクトは、たとえデジタルのものであっても、終わる必要がある。私たちは、DH のプロジェクトを終わらせるための方策と節目を調べてきた。</li>
             <li lang="en"><strong>How should we preserve projects to retain their dynamic
                     features?</strong> By extrapolating from existing theoretical models and
                 experimenting with our own projects, we have developed programming strategies to
@@ -95,6 +105,7 @@
                 existants et en expérimentant avec nos propres projets, nous avons développé des
                 stratégies de programmation pour maintenir la facilité d’utilisation et la
                 fonctionnalité des sites.</li>
+            <li lang="ja"><strong>動的な機能を保ったまま、プロジェクトをどう保存すべきか。</strong> 既存の理論的なモデルを発展させ、自らのプロジェクトで試すことで、サイトの使いやすさと機能を保つためのプログラミングの方策を作り上げてきた。</li>
             <li lang="en"><strong>Where should projects be archived?</strong> While university
                 libraries are reliable repositories for static digital material, we need multiple
                 repositories that can preserve the dynamic features of projects. However, such
@@ -108,6 +119,7 @@
                 amplifiera également les défis technologiques, économiques et politiques de la
                 préservation, y compris les questions de propriété intellectuelle ainsi que les
                 stratégies de maintien, la stabilité à long terme et les questions d'accès.</li>
+            <li lang="ja"><strong>プロジェクトはどこにアーカイブすべきか。</strong> 大学図書館は静的なデジタル資料のリポジトリとしては信頼できるが、プロジェクトの動的な機能を保存できるリポジトリが複数必要である。しかし、そうした分散型のアーカイブは、保存に伴う技術的・経済的・政治的な課題も大きくする。知的財産の問題に加え、維持の方策、長期的な安定性、利用の問題などである。</li>
         </ul>
     </main>
 </body>
