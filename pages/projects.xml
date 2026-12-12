@@ -4,6 +4,7 @@
 	<h1 lang="fr">Projets</h1>
 	<h1 lang="ja">プロジェクト</h1>
     <h3 lang="en">Building Sustainable Digital Humanities Projects</h3>
+    <h3 lang="ja">持続可能なデジタル・ヒューマニティーズのプロジェクトを作る</h3>
     <main>
 
         <p lang="en">The Endings project began with a portfolio of four long-running University of Victoria
@@ -134,7 +135,7 @@
             now hosted elsewhere and is no longer Endings-compliant.</p>
 			
 		<p lang="fr">La plupart de ces derniers projets en sont encore à leurs débuts, et un ou deux d'entre eux ne font que commencer. En fait, il est beaucoup plus facile de concevoir un projet à partir de zéro en pensant à sa longévité que de sauver ou de retravailler un ancien projet qui a été longtemps actif. Un projet supplémentaire, le <cite>Scandinavian Canadian Studies Journal</cite>, était à l'origine un site conforme aux principes Endings, mais en raison d'un changement de rédacteur en chef, il est désormais hébergé ailleurs et n'est plus compatible avec ces principes.</p>
-		<p lang="ja">これらのプロジェクトの多くは今も活動の盛りにあり、始まったばかりのものも 1 つか 2 つある。実のところ、長年続いてきた古いプロジェクトを救い出したり作り直したりするより、最初から長期的な持続を念頭に置いて設計するほうがはるかに容易である。もう 1 つのプロジェクト <i>Scandinavian Canadian Studies Journal</i> は、もとは Endings のサイトであったが、編集体制の変更により現在は別の場所で運営されており、もはや Endings には準拠していない。</p>
+		<p lang="ja">これらのプロジェクトの大半は今も活動の盛りにあり、始まったばかりのものも 1 つか 2 つある。実のところ、長年続いてきた古いプロジェクトを救い出したり作り直したりするより、最初から長期的な持続を念頭に置いて設計するほうがはるかに容易である。もう 1 つのプロジェクト <i>Scandinavian Canadian Studies Journal</i> は、もとは Endings のサイトであったが、編集者の交代により現在は別の場所で運営されており、もはや Endings には準拠していない。</p>
 
         
         <div id="map-of-early-modern-london">
@@ -206,7 +207,7 @@
 
 		</ul>
 		<ul lang="ja">
-		    <li>場所（通り、敷地、劇場、居酒屋、教会、区、地形など）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaLocation.htm?listType=subcategory">場所誌（Placeography）</a></li>
+		    <li>場所（通り、地点、劇場、居酒屋、教会、区、地形など）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaLocation.htm?listType=subcategory">場所誌（Placeography）</a></li>
 		    <li>近世のロンドンの人々（歴史上の人物と文学上の人物）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaPersonography.htm?listType=subcategory">人物誌（Personography）</a></li>
 		    <li>組織（同業組合やその他の法人など）の<a href="https://mapoflondon.uvic.ca/mdtEncyclopediaOrganization.htm">組織誌（Orgography）</a></li>
 		    <li>一次資料と二次資料の<a href="https://mapoflondon.uvic.ca/GLOSS1.htm">文献目録</a></li>
@@ -269,7 +270,7 @@
             <p lang="fr">
                 Cette anthologie virtuelle est tout d’abord ancrée dans la parole polémique relative au mariage, déployée en trois tranches chronologiques. Entre 1570 environ et 1630, la satire misogyne et misogame connaît une floraison importante : les topoi du Moyen Âge se renouvellent grâce à des gloses pseudo-savantes sur le discours médical et des comparaisons culturelles inspirées par les récits de voyage d’exploration. Les allusions historiques et mythologiques traditionnelles sont également ravivées pour mieux alimenter la critique des femmes et du mariage. Quand cette nouvelle polémique disparaît du monde de l’édition textuelle aux années 1630, la satire dirigée contre les mégères et leurs maris cocus se récupère dans les gravures ; nous en fournissons plus de 70 exemples. Reléguée à ces images populaires jusqu’au dernier quart du siècle, la satire de la femme et du mariage fait encore peau neuve dans certains ouvrages de fiction et au théâtre dès les années 1680.
             </p>
-            <p lang="ja">このデジタル・アンソロジーは、何よりもまず、結婚をめぐる論争的な言説に根ざしており、年代順に 3 つの部分に分かれる。1570 年頃から 1630 年頃にかけて、女性嫌悪と結婚嫌悪の風刺が盛んになった。中世の常套表現が、医学的言説への疑似科学的な注解や、探検家の旅行記に着想を得た文化の比較を通じて刷新された。歴史や神話への伝統的な言及も、女性と結婚への批判を煽るために再び用いられた。この<q>新しい論争</q>が 1630 年代にテキストの出版の世界から姿を消すと、口やかましい妻と寝取られ夫に向けた風刺は版画に引き継がれた。その例を 70 点以上収めている。世紀の最後の四半期までこうした大衆的な図像に追いやられていた女性と結婚への風刺は、1680 年代以降、一部の物語作品や演劇で再び息を吹き返した。</p>
+            <p lang="ja">このデジタル・アンソロジーは、何よりもまず、結婚をめぐる論争的な言説に根ざしており、その言説は年代順に 3 つの部分に分かれる。1570 年頃から 1630 年頃にかけて、女性嫌悪と結婚嫌悪の風刺が盛んになった。中世の常套表現が、医学的言説への疑似科学的な注解や、探検家の旅行記に着想を得た文化の比較を通じて刷新された。歴史や神話への伝統的な言及も、女性と結婚への批判を煽るために再び用いられた。この<q>新しい論争</q>が 1630 年代にテキストの出版の世界から姿を消すと、口やかましい妻と寝取られ夫に向けた風刺は版画に引き継がれた。その例を 70 点以上収めている。世紀の最後の四半期までこうした大衆的な図像に追いやられていた女性と結婚への風刺は、1680 年代以降、一部の物語作品や演劇で再び息を吹き返した。</p>
             
             <p lang="en">
                 While misogyny was present in varying degrees in the criticism of marriage throughout the century, the valorization of wives was evident in the textual production emanating from the salons, especially from the 1650s onwards under the influence of the movement known as <i>Préciosité</i>. The celebration of women received a further boost when fairy tales became fashionable at the turn of the eighteenth century; in both cases, the success of women writers was a key element. Between the 1640s and 1670s, even Catholic treatises on marriage praised women and supported both members of the couple in the face of the challenges of marriage, which was usually arranged.
@@ -349,6 +350,13 @@
 			<li>servir de source pour le vocabulaire et les expressions Nxaʔamxčín ;</li>
 			<li>servir de source pour la création d'un dictionnaire Nxaʔamxčín en format imprimé ;</li>
 			<li>servir de modèle pour le rôle de la numérisation dans la préservation et la revitalisation des langues.</li>
+		</ul>
+		<ul lang="ja">
+			<li>これらの資料を、カードやノートに収めたままにせず、Nxaʔamxčín の共同体が利用でき、容易に参照できるようにすること</li>
+			<li>学習者・教師・話者・言語学者のための、検索できるツールとなること</li>
+			<li>Nxaʔamxčín 語の語彙と句の典拠となること</li>
+			<li>印刷版の Nxaʔamxčín 語辞書を作るための典拠となること</li>
+			<li>言語の保存と再活性化においてデジタル化が果たす役割のモデルとなること</li>
 		</ul>
         
         </div>
